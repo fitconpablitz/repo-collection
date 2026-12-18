@@ -1,6 +1,6 @@
 # Repositorios de GitHub — colección de Pablo
 
-Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **161 entradas en 12 secciones.**
+Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **162 entradas en 12 secciones.**
 
 Última sincronización desde Notion: 2026-12-18. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
 
@@ -13,7 +13,7 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [5. Guías de IA y exportación](#5-guías-de-ia-y-exportación) — 16
 - [6. Prospección y clientes](#6-prospección-y-clientes) — 9
 - [7. Diseño de interfaces](#7-diseño-de-interfaces) — 44
-- [8. Seguridad](#8-seguridad) — 5
+- [8. Seguridad](#8-seguridad) — 6
 - [9. Modelos y plataformas de IA](#9-modelos-y-plataformas-de-ia) — 8
 - [10. DevOps e infraestructura](#10-devops-e-infraestructura) — 16
 - [11. Stack web](#11-stack-web) — 9
@@ -169,6 +169,7 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [TailRemote](https://github.com/LewisOrton/tailremote) — Escritorio remoto gratuito y de código abierto de unos 0.5 MB: instalas el host en macOS, Windows u Omarchy y controlas la pantalla desde cualquier navegador por Tailscale o LAN, sin cuenta, sin app visora y sin servidor relay, hasta 120 fps. Licencia AGPL-3.0. [Sitio](https://tailremote.com)
 - [SkillSpector (NVIDIA)](https://github.com/NVIDIA/SkillSpector) — Escáner de seguridad que analiza skills de agentes (Claude Code, Codex, MCP) antes de instalarlas buscando prompt injection, exfiltración de datos y riesgos de cadena de suministro. Licencia Apache-2.0.
 - [HexStrike AI MCP](https://github.com/0x4m4/hexstrike-ai) — Servidor MCP que permite a agentes de IA ejecutar más de 150 herramientas de ciberseguridad para pentesting y bug bounty; solo para sistemas propios o con autorización.
+- [claude-red (SnailSploit)](https://github.com/SnailSploit/Claude-Red) — Biblioteca curada de skills de seguridad ofensiva para el sistema de skills de Claude: cada skill es un SKILL.md con metodología experta por superficie de ataque (SQLi, shellcode, evasión EDR, desarrollo de exploits, etc.) para red team autorizado, bug bounty, investigación de seguridad y CTF; solo para sistemas propios o con autorización. Licencia MIT.
 
 ## 9. Modelos y plataformas de IA
 

@@ -2,7 +2,7 @@
   "title": "Repositorios de GitHub",
   "source": "Notion: Repositorios de GitHub",
   "synced_at": "2026-12-18",
-  "total_entries": 161,
+  "total_entries": 162,
   "sections": [
     {
       "name": "1. Descomponer y planear la animación",
@@ -1480,6 +1480,17 @@
             {
               "label": "Repositorio",
               "url": "https://github.com/0x4m4/hexstrike-ai"
+            }
+          ]
+        },
+        {
+          "name": "claude-red (SnailSploit)",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "description": "Biblioteca curada de skills de seguridad ofensiva para el sistema de skills de Claude: cada skill es un SKILL.md con metodología experta por superficie de ataque (SQLi, shellcode, evasión EDR, desarrollo de exploits, etc.) para red team autorizado, bug bounty, investigación de seguridad y CTF; solo para sistemas propios o con autorización. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/SnailSploit/Claude-Red"
             }
           ]
         }
