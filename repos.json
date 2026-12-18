@@ -1,0 +1,1919 @@
+{
+  "title": "Repositorios de GitHub",
+  "source": "Notion: Repositorios de GitHub",
+  "synced_at": "2026-12-18",
+  "total_entries": 161,
+  "sections": [
+    {
+      "name": "1. Descomponer y planear la animación",
+      "entries": [
+        {
+          "name": "reanimate",
+          "url": "https://github.com/NiazMorshed2007/reanimate",
+          "description": "Descompone una animación de referencia fotograma a fotograma para comparar movimientos y diferencias de tiempo.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/NiazMorshed2007/reanimate"
+            }
+          ]
+        },
+        {
+          "name": "motion-design-skill",
+          "url": "https://github.com/LottieFiles/motion-design-skill",
+          "description": "Guía para que un asistente de IA controle duración de movimientos, curvas de easing y el orden de entrada y salida.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/LottieFiles/motion-design-skill"
+            }
+          ]
+        },
+        {
+          "name": "motionmaxxing",
+          "url": "https://github.com/Tejashmakwana/motionmaxxing",
+          "description": "Revisa tipografía, composición y fotogramas clave para encontrar qué se puede mejorar en una animación.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Tejashmakwana/motionmaxxing"
+            }
+          ]
+        },
+        {
+          "name": "video2html (rtadewald/skills)",
+          "url": "https://github.com/rtadewald/skills",
+          "description": "Skill que reconstruye una UI animada desde un video corto y su imagen origen como página HTML viva, con GSAP, shaders, partículas y Three.js.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/rtadewald/skills"
+            }
+          ]
+        },
+        {
+          "name": "claude-motion (whaleyxbt)",
+          "url": "https://github.com/whaleyxbt/claude-motion",
+          "description": "Toolkit de motion design para agentes de código sobre Remotion: reglas de animación, revisión de frames, motor de sonido y render a video 60 fps. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/whaleyxbt/claude-motion"
+            }
+          ]
+        },
+        {
+          "name": "design-to-motion (elayadesign/ai-design-skills)",
+          "url": "https://github.com/elayadesign/ai-design-skills",
+          "description": "Skill que convierte un diseño estático (frame de Figma, dashboard o captura) en réplica HTML animada en bucle y exporta MP4 y GIF. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/elayadesign/ai-design-skills"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "2. Ilustración y animación por código",
+      "entries": [
+        {
+          "name": "anidoodle",
+          "url": "https://github.com/alexgreensh/anidoodle",
+          "description": "Crea ilustraciones, garabatos y animaciones en bucle con código.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/alexgreensh/anidoodle"
+            }
+          ]
+        },
+        {
+          "name": "cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Crea con código trailers de producto y visuales en movimiento.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Leonxlnx/cinetic"
+            }
+          ]
+        },
+        {
+          "name": "Manim",
+          "url": "https://github.com/ManimCommunity/manim",
+          "description": "Convierte fórmulas matemáticas, geometría y gráficos en animaciones.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/ManimCommunity/manim"
+            }
+          ]
+        },
+        {
+          "name": "blender-skills",
+          "url": "https://github.com/EL4CTEO/blender-skills",
+          "description": "Guía para que un asistente de IA siga los flujos de Blender: modelado, iluminación, animación y render.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/EL4CTEO/blender-skills"
+            }
+          ]
+        },
+        {
+          "name": "C++ 3D Styles",
+          "url": "https://github.com/petergpt/cpp-3d-styles",
+          "description": "Proyecto de código abierto para que agentes de IA creen animaciones 3D cinematográficas con código C++ editable en vez de generar píxeles: 630 estilos reutilizables, 15 ejemplos de cine y control preciso de luz, cámara y movimiento. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/petergpt/cpp-3d-styles"
+            }
+          ]
+        },
+        {
+          "name": "Motion Canvas",
+          "url": "https://github.com/motion-canvas/motion-canvas",
+          "description": "Librería TypeScript con editor y vista previa en tiempo real para crear animaciones vectoriales informativas sincronizadas con voz en off. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/motion-canvas/motion-canvas"
+            }
+          ]
+        },
+        {
+          "name": "Motion",
+          "url": "https://github.com/motiondivision/motion",
+          "description": "Librería de animación para JavaScript, React y Vue (antes Framer Motion), con gestos, springs, transiciones de layout y efectos ligados al scroll. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/motiondivision/motion"
+            }
+          ]
+        },
+        {
+          "name": "Ola",
+          "url": "https://github.com/franciscop/ola",
+          "description": "Librería pequeña para interpolar números en tiempo real con transiciones suaves, incluso si el valor cambia a mitad de la animación. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/franciscop/ola"
+            }
+          ]
+        },
+        {
+          "name": "Anime.js",
+          "url": "https://github.com/juliangarnier/anime",
+          "description": "Motor de animación JavaScript ligero para CSS, SVG, HTML, WebGL, WebGPU y Canvas2D, con editor visual. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/juliangarnier/anime"
+            }
+          ]
+        },
+        {
+          "name": "Shifty",
+          "url": "https://github.com/jeremyckahn/shifty",
+          "description": "Motor de tweening en TypeScript, ligero y rápido, con control de reproducción y soporte de promesas para animaciones personalizables. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/jeremyckahn/shifty"
+            }
+          ]
+        },
+        {
+          "name": "Two.js",
+          "url": "https://github.com/jonobr1/two.js",
+          "description": "API de dibujo 2D para la web que renderiza con la misma interfaz en WebGL, Canvas2D y SVG. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/jonobr1/two.js"
+            }
+          ]
+        },
+        {
+          "name": "Lottie Web",
+          "url": "https://github.com/airbnb/lottie-web",
+          "description": "Reproduce en web, Android, iOS y React Native animaciones de After Effects exportadas como JSON con Bodymovin. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/airbnb/lottie-web"
+            }
+          ]
+        },
+        {
+          "name": "TweenJS",
+          "url": "https://github.com/CreateJS/TweenJS",
+          "description": "Librería de tweening en JavaScript para animar propiedades numéricas y de CSS encadenando pasos, esperas y llamadas. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/CreateJS/TweenJS"
+            }
+          ]
+        },
+        {
+          "name": "LUME",
+          "url": "https://github.com/lume/lume",
+          "description": "Elementos HTML para experiencias 2D y 3D interactivas con CSS3D y WebGL, aceleradas por GPU. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/lume/lume"
+            }
+          ]
+        },
+        {
+          "name": "gifenc",
+          "url": "https://github.com/mattdesl/gifenc",
+          "description": "Codificador GIF rápido y ligero en JavaScript puro, para navegador y Node, con cuantización de color y soporte de workers. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/mattdesl/gifenc"
+            }
+          ]
+        },
+        {
+          "name": "Konva",
+          "url": "https://github.com/konvajs/konva",
+          "description": "Framework de Canvas 2D para gráficos interactivos, editores de diseño, pizarras y diagramas, con eventos, arrastrar y soltar, transformaciones y animación. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/konvajs/konva"
+            }
+          ]
+        },
+        {
+          "name": "teardown (elvarofficial)",
+          "url": "https://github.com/elvarofficial/teardown",
+          "description": "Skill de Claude Code que convierte cualquier máquina o mecanismo en un simulador 3D interactivo en una sola página HTML offline, desarmable por piezas con paneles de datos reales y tour automático; también graba video a 60 fps. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/elvarofficial/teardown"
+            }
+          ]
+        },
+        {
+          "name": "anatomy (wheresryan22)",
+          "url": "https://github.com/wheresryan22/anatomy",
+          "description": "Skill de agente (Claude Code, Codex, OpenCode y otros) que explica una idea técnica construyéndola como un objeto físico funcional en ilustraciones isométricas interactivas en SVG, WebGL y 3D. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/wheresryan22/anatomy"
+            }
+          ]
+        },
+        {
+          "name": "SeeCode (Aryanutkarsh)",
+          "url": "https://github.com/Aryanutkarsh/SeeCode",
+          "description": "Skill/plugin para Claude y otros agentes de código que genera diagramas animados y explorables de 45 tipos (arquitectura, flujo, secuencia, ER) desde una spec corta en JSON, exportables a HTML, SVG, PNG, GIF o MP4. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Aryanutkarsh/SeeCode"
+            }
+          ]
+        },
+        {
+          "name": "anima (Garinmckayl)",
+          "url": "https://github.com/Garinmckayl/anima",
+          "description": "Skill de Claude Code que genera figuras de biología interactivas e isométricas (anatomía, neurobiología, farmacología, células) en HTML standalone, con cada número citado con su fuente. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Garinmckayl/anima"
+            }
+          ]
+        },
+        {
+          "name": "HyperFrames (HeyGen)",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Framework open source que convierte HTML, CSS, medios y animaciones en video MP4 determinista, con CLI y skills para agentes de código. Licencia Apache 2.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/heygen-com/hyperframes"
+            }
+          ]
+        },
+        {
+          "name": "raea (Render Anything Engine)",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description": "Motor GPU para que un agente de IA cree videos, motion graphics, 3D y juegos en React/TypeScript renderizados localmente.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://raea.io/"
+            },
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/shinyobjectz/raea"
+            }
+          ]
+        },
+        {
+          "name": "/zach-d-films (artemnovitckii/claude-animation-skills)",
+          "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/zach-d-films",
+          "description": "Skill de Claude Code que genera un short vertical 9:16 estilo \"what if\" en 3D cartoon con three.js, impactos en cámara lenta y captions sincronizados a la voz.",
+          "links": [
+            {
+              "label": "Skill",
+              "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/zach-d-films"
+            }
+          ]
+        },
+        {
+          "name": "/stick-figure (artemnovitckii/claude-animation-skills)",
+          "url": "https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/stick-figure/SKILL.md",
+          "description": "Skill que genera un reel explainer 9:16 de 30-45 s con personajes stick-figure animados en código, voz, captions, música y efectos.",
+          "links": [
+            {
+              "label": "Skill",
+              "url": "https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/stick-figure/SKILL.md"
+            }
+          ]
+        },
+        {
+          "name": "/map-route (artemnovitckii/claude-animation-skills)",
+          "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/map-route",
+          "description": "Skill que genera una animación de mapa 3D para reel: ruta que se dibuja sola con la cámara siguiéndola, pin y tarjeta de ETA.",
+          "links": [
+            {
+              "label": "Skill",
+              "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/map-route"
+            }
+          ]
+        },
+        {
+          "name": "/breakdown (artemnovitckii/claude-animation-skills)",
+          "url": "https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/breakdown/SKILL.md",
+          "description": "Skill que genera una animación 3D tipo exploded view para reel: un teléfono se desarma capa por capa con líneas y etiquetas.",
+          "links": [
+            {
+              "label": "Skill",
+              "url": "https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/breakdown/SKILL.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "3. Partículas, 3D y postproducción",
+      "entries": [
+        {
+          "name": "three.quarks",
+          "url": "https://github.com/alchemist0823/three.quarks",
+          "description": "Añade efectos de partículas a escenas de Three.js, como chispas y humo.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/alchemist0823/three.quarks"
+            }
+          ]
+        },
+        {
+          "name": "react-postprocessing",
+          "url": "https://github.com/pmndrs/react-postprocessing",
+          "description": "Añade postproducción a escenas de React Three Fiber, como bloom (brillo) y profundidad de campo.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/pmndrs/react-postprocessing"
+            }
+          ]
+        },
+        {
+          "name": "Tweakpane",
+          "url": "https://github.com/cocopon/tweakpane",
+          "description": "Panel con sliders para ajustar valores en tiempo real y ver el cambio en pantalla al instante.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/cocopon/tweakpane"
+            }
+          ]
+        },
+        {
+          "name": "EffectCraft",
+          "url": "https://github.com/storytold/effectcraft",
+          "description": "Herramienta de motion graphics y composición hecha en Rust, estilo After Effects.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/storytold/effectcraft"
+            }
+          ]
+        },
+        {
+          "name": "MengTo Skills (Room 07)",
+          "url": "https://github.com/MengTo/Skills/blob/main/ROOM-07.md",
+          "description": "Las cinco skills de Three.js que Meng To usó para construir su cuarto 3D interactivo ([mengto.com](http://mengto.com)): escenas, materiales, cámara e interacción para agentes de código.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/MengTo/Skills/blob/main/ROOM-07.md"
+            }
+          ]
+        },
+        {
+          "name": "sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "Motor de modelado 3D en Rust puro (1.2 MB) para agentes de IA, alternativa independiente a Blender headless: modelado B-rep, CLI y servidor MCP.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/wrong-nebula/sculta"
+            }
+          ]
+        },
+        {
+          "name": "blenderless",
+          "url": "https://github.com/oqton/blenderless",
+          "description": "Paquete de Python para renderizar con Blender en modo headless (sin interfaz) de forma sencilla, útil para automatizar renders.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/oqton/blenderless"
+            }
+          ]
+        },
+        {
+          "name": "vgpu",
+          "url": "https://github.com/vercel-labs/vgpu",
+          "description": "Librería TypeScript modular para WebGPU: shaders tipados, escenas 3D, tensores en GPU, redes neuronales y visualización matemática, con el mismo código en navegador, Node headless y tests. Pensada también para agentes de código, con docs y validación de shaders por CLI. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/vercel-labs/vgpu"
+            },
+            {
+              "label": "Sitio",
+              "url": "https://vgpu.sh"
+            }
+          ]
+        },
+        {
+          "name": "FLiTo (Apple)",
+          "url": "https://github.com/apple-aiml-research/ml-flito",
+          "description": "Modelo de Apple de generación 3D desde una sola imagen en un paso, con demo image-to-3D para Mac Apple silicon o Linux con GPU.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/apple-aiml-research/ml-flito"
+            }
+          ]
+        },
+        {
+          "name": "Spline (splinetool)",
+          "url": "https://github.com/splinetool",
+          "description": "Herramienta colaborativa de diseño 3D en el navegador para crear escenas interactivas y publicarlas en web y apps.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://spline.design/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/splinetool"
+            }
+          ]
+        },
+        {
+          "name": "Poly Haven",
+          "url": "https://polyhaven.com",
+          "description": "Biblioteca gratuita de assets 3D en CC0: HDRIs, texturas PBR y modelos 3D, sin cuenta ni atribución.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://polyhaven.com"
+            }
+          ]
+        },
+        {
+          "name": "immersive-section-skill (DanteboIz420)",
+          "url": "https://github.com/DanteboIz420/immersive-section-skill",
+          "description": "Skill gratuita para crear secciones web 3D inmersivas controladas por scroll con three.js.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/DanteboIz420/immersive-section-skill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "4. Música, voz y subtítulos",
+      "entries": [
+        {
+          "name": "Openverse",
+          "url": "https://github.com/WordPress/openverse",
+          "description": "Busca efectos de sonido y música con licencia abierta y muestra las condiciones de uso de cada recurso.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/WordPress/openverse"
+            }
+          ]
+        },
+        {
+          "name": "librosa",
+          "url": "https://github.com/librosa/librosa",
+          "description": "Detecta la posición de los beats de la música para que la imagen cambie al ritmo.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/librosa/librosa"
+            }
+          ]
+        },
+        {
+          "name": "WhisperX",
+          "url": "https://github.com/m-bain/whisperX",
+          "description": "Convierte voz a texto con marcas de tiempo por palabra para alinear los subtítulos.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/m-bain/whisperX"
+            }
+          ]
+        },
+        {
+          "name": "RiverFlux Audio",
+          "url": "https://riverfluxaudio.com/",
+          "description": "Plugins de audio gratuitos para Mac, Windows y Linux: la colección Relic recrea unidades clásicas de estudio (compresores, EQ, máquinas de cinta y channel strips) y Spatial EQ es un EQ 3D gratuito de 8 bandas con profundidad por banda.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://riverfluxaudio.com/"
+            },
+            {
+              "label": "Relic en Gumroad",
+              "url": "https://riverfluxaudio.gumroad.com/l/Relic"
+            }
+          ]
+        },
+        {
+          "name": "Knightsnare",
+          "url": "https://knightsnare.com",
+          "description": "Plugins independientes inspirados en instrumentos y equipos vintage: cajas de ritmos, reverbs digitales de los 80, delay, eco de cinta, sintes y procesadores de dinámica, varios gratuitos y otros con código abierto AGPL-3.0 para compilar o instaladores oficiales de pago. VST3 y AU en Mac, Windows y Linux.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://knightsnare.com"
+            }
+          ]
+        },
+        {
+          "name": "Flatwater",
+          "url": "https://github.com/MaymiPR/Flatwater",
+          "description": "Recreaciones de código abierto de plugins de mezcla de Waves (compresores vocales y de bus, realce de graves, delay híbrido, pitch y más), probadas por null test contra los originales. VST3, CLAP y AU para Windows, macOS y Linux. Licencia AGPL-3.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/MaymiPR/Flatwater"
+            }
+          ]
+        },
+        {
+          "name": "Pipecat",
+          "url": "https://github.com/pipecat-ai/pipecat",
+          "description": "Framework Python de código abierto (mantenido por Daily) para construir agentes conversacionales de voz y multimodales en tiempo real orquestando STT, LLM, TTS y transporte. Licencia BSD-2-Clause.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/pipecat-ai/pipecat"
+            },
+            {
+              "label": "Sitio",
+              "url": "https://pipecat.ai"
+            }
+          ]
+        },
+        {
+          "name": "Walzer",
+          "url": "https://github.com/DominikScholz/walzer",
+          "description": "\"El three.js del audio\": escribir canciones en pocas líneas de JavaScript en un editor en vivo y reproducirlas en cualquier app con un motor Rust/WASM. Licencia MIT, etapa temprana.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/DominikScholz/walzer"
+            }
+          ]
+        },
+        {
+          "name": "caramel-2 (naklecha)",
+          "url": "https://github.com/naklecha/caramel-2",
+          "description": "Modelo de texto a voz en inglés de 1.1B de parámetros, open source, que corre offline en Macs con Apple Silicon. Licencia Apache-2.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/naklecha/caramel-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "5. Guías de IA y exportación",
+      "entries": [
+        {
+          "name": "Remotion Skills",
+          "url": "https://github.com/remotion-dev/skills",
+          "description": "Guía oficial de Remotion para asistentes de IA que crean video con código.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/remotion-dev/skills"
+            }
+          ]
+        },
+        {
+          "name": "FFmpeg",
+          "url": "https://github.com/FFmpeg/FFmpeg",
+          "description": "Une imagen y audio y exporta el MP4 final listo para subir.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/FFmpeg/FFmpeg"
+            }
+          ]
+        },
+        {
+          "name": "ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "description": "Sistema de optimización para agentes de código: 72 agentes, 328 skills, hooks, reglas y memoria para planear, probar, implementar y revisar con TDD y seguridad. Funciona con Claude Code, Codex y OpenCode (beta).",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/affaan-m/ECC"
+            }
+          ]
+        },
+        {
+          "name": "Modern Web Guidance (Google Chrome)",
+          "url": "https://github.com/GoogleChrome/modern-web-guidance",
+          "description": "Skills oficiales que meten en el agente de código las buenas prácticas web actuales y datos de compatibilidad de navegadores, para que deje de escribir frontend como hace años: CSS y layout, HTML y DOM, JavaScript y APIs modernas. Licencia Apache-2.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/GoogleChrome/modern-web-guidance"
+            }
+          ]
+        },
+        {
+          "name": "slavingia/skills — The Minimalist Entrepreneur",
+          "url": "https://github.com/slavingia/skills",
+          "description": "Las 10 skills de Claude Code de Sahil Lavingia (fundador de Gumroad) basadas en su libro: encontrar comunidad, validar la idea, MVP, vender a mano antes de programar, primeros 100 clientes, precios, marketing y revisión minimalista de decisiones.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/slavingia/skills"
+            }
+          ]
+        },
+        {
+          "name": "MarkItDown (Microsoft)",
+          "url": "https://github.com/microsoft/markitdown",
+          "description": "Utilidad de Python que convierte PDF, Word, PowerPoint, Excel, HTML, CSV, JSON, ZIP, EPUB, imágenes y audio a Markdown listo para LLMs y análisis de texto. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/microsoft/markitdown"
+            }
+          ]
+        },
+        {
+          "name": "n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "description": "Plataforma fair-code de automatización de flujos y agentes de IA: lienzo visual con nodos más código propio, autoalojada o en la nube, con más de 1,500 integraciones según su README. Licencia Sustainable Use, no es open source OSI.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/n8n-io/n8n"
+            },
+            {
+              "label": "Sitio",
+              "url": "https://n8n.io"
+            }
+          ]
+        },
+        {
+          "name": "n8n-workflows (Zie619)",
+          "url": "https://github.com/Zie619/n8n-workflows",
+          "description": "Colección comunitaria buscable de workflows de n8n listos para importar como JSON: el README habla de 4,343 workflows, 365 integraciones y 15 categorías. Revisar cada nodo y conectar cuentas propias antes de usarlos. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Zie619/n8n-workflows"
+            }
+          ]
+        },
+        {
+          "name": "terminal-phone",
+          "url": "https://github.com/govijr/terminal-phone",
+          "description": "Pone un simulador de iOS, o tu iPhone real emparejado, dentro de la terminal para tocar, escribir, arrastrar y hacer scroll como en un teléfono de verdad, y tu agente de código lo maneja por CLI JSON o servidor MCP para compilar la app, instalarla, probarla y verificar el resultado. Incluye grabación, capturas listas para App Store y flujos de prueba en YAML. Requiere Mac con Apple silicon, macOS 15+ y Xcode 26+. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/govijr/terminal-phone"
+            }
+          ]
+        },
+        {
+          "name": "TokenEconomizer (Microsoft)",
+          "url": "https://github.com/microsoft/TokenEconomizer",
+          "description": "Plugin de Microsoft Research/UC Berkeley para agentes de código (Claude Code, Codex, Copilot CLI, Pi) que aprende de sesiones previas en un repo para podar herramientas sin uso, recordar datos del repo y cortar bucles de fallo, bajando el costo en tokens. Licencia MIT según GitHub.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/microsoft/TokenEconomizer"
+            }
+          ]
+        },
+        {
+          "name": "Agent Reach",
+          "url": "https://github.com/Panniantong/agent-reach",
+          "description": "CLI/skill en Python que da a agentes de IA acceso de solo lectura y búsqueda a X, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu y más, sin pagar las APIs de cada plataforma. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Panniantong/agent-reach"
+            }
+          ]
+        },
+        {
+          "name": "Firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "API de datos web para agentes: busca, scrapea y crawlea sitios convirtiéndolos en Markdown/JSON estructurado listo para LLMs. Licencia AGPL-3.0 (SDKs MIT).",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/firecrawl/firecrawl"
+            },
+            {
+              "label": "Sitio",
+              "url": "https://firecrawl.dev"
+            }
+          ]
+        },
+        {
+          "name": "n8n-mcp",
+          "url": "https://github.com/czlonkowski/n8n-mcp",
+          "description": "Servidor MCP comunitario (no es de n8n) que permite a asistentes como Claude, ChatGPT o Cursor operar una instancia de n8n: crear, editar, validar, probar y depurar workflows. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/czlonkowski/n8n-mcp"
+            }
+          ]
+        },
+        {
+          "name": "system_prompts_leaks (asgeirtj)",
+          "url": "https://github.com/asgeirtj/system_prompts_leaks",
+          "description": "carpeta Anthropic — Archivo actualizado a diario con los system prompts filtrados/publicados de Claude ([claude.ai](http://claude.ai) y Claude Code, carpeta Anthropic) y de ChatGPT, Gemini, Cursor, Copilot y 30+ herramientas más; útil como referencia de cómo estructuran sus agentes. Licencia CC0-1.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/asgeirtj/system_prompts_leaks"
+            }
+          ]
+        },
+        {
+          "name": "DeskDive",
+          "url": "https://github.com/lymvista/DeskDive",
+          "description": "Alternativa open source en Rust a OpenAI Skydive para controlar el escritorio con modelos de IA, con servidor MCP por stdio.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/lymvista/DeskDive"
+            }
+          ]
+        },
+        {
+          "name": "OpenBot (CopilotKit)",
+          "url": "https://github.com/CopilotKit/openbot",
+          "description": "Workspace open source y self-hostable de compañeros de IA con su propio entorno, compatible con cualquier agente, modelo y herramienta.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/CopilotKit/openbot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "6. Prospección y clientes",
+      "entries": [
+        {
+          "name": "MailerFind",
+          "url": "https://mailerfind.com",
+          "description": "Encuentra clientes potenciales en Instagram, X y Google Maps, enriquece sus datos de contacto (email, web y teléfono) y envía campañas de correo en frío personalizadas con IA.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://mailerfind.com"
+            }
+          ]
+        },
+        {
+          "name": "Sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "description": "Agente de prospección B2B de código abierto: busca empresas que encajan con tu cliente ideal, encuentra a quien decide, verifica su correo, escribe la secuencia y la envía desde tu buzón con tu aprobación. Funciona con tu plan de Claude o ChatGPT, sin API key.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/ethanplusai/sellbird"
+            }
+          ]
+        },
+        {
+          "name": "MoneyPrinterTurbo",
+          "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+          "description": "Convierte un tema o palabra clave en un video corto terminado: guion con IA, material visual, voz, subtítulos y música.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+            }
+          ]
+        },
+        {
+          "name": "yt-dlp",
+          "url": "https://github.com/yt-dlp/yt-dlp",
+          "description": "Descarga video y audio de YouTube, Instagram (reels), TikTok y miles de sitios más, listo para editar.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/yt-dlp/yt-dlp"
+            }
+          ]
+        },
+        {
+          "name": "Dreamina Seedance",
+          "url": "https://dreamina.capcut.com/es-es/tools/seedance-video-generator",
+          "description": "Plataforma oficial de ByteDance/CapCut para generar video con IA usando el modelo Seedance: texto, imagen, video y audio de referencia, con audio sincronizado.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://dreamina.capcut.com/es-es/tools/seedance-video-generator"
+            }
+          ]
+        },
+        {
+          "name": "OpenShorts",
+          "url": "https://github.com/mutonby/openshorts",
+          "description": "Generador de clips con IA autoalojable que convierte videos largos (podcasts, streams, entrevistas) en shorts verticales 9:16 con detección de momentos, face tracking, subtítulos y doblaje. Licencia MIT en el core (la carpeta cloud/ lleva licencia comercial).",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/mutonby/openshorts"
+            }
+          ]
+        },
+        {
+          "name": "AiToEarn (AI to Earn)",
+          "url": "https://github.com/yikart/aitoearn",
+          "description": "Plataforma/agente de marketing de contenido con IA para empresas de una persona y creadores: crea, publica, interactúa y monetiza contenido en múltiples plataformas sociales. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/yikart/aitoearn"
+            },
+            {
+              "label": "Sitio",
+              "url": "https://aitoearn.ai"
+            }
+          ]
+        },
+        {
+          "name": "Invoice Ninja",
+          "url": "https://github.com/invoiceninja/invoiceninja",
+          "description": "App de facturación, cotizaciones, pagos en línea, gastos, proyectos y control de tiempo para freelancers y pymes, alojada o autoalojada. Licencia Elastic 2.0 (source-available, no se puede revender como SaaS).",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/invoiceninja/invoiceninja"
+            },
+            {
+              "label": "Sitio",
+              "url": "https://invoiceninja.com/"
+            }
+          ]
+        },
+        {
+          "name": "Creago",
+          "url": "https://creagoai.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+          "description": "Add-on de pago que se conecta por MCP a Claude Code, Codex, Cursor y otros agentes para hacer videos animados para Reels/Shorts/YouTube en 64 estilos estudiados de videos virales, desde una línea de texto; incluye Creago GTA Clipper para clips verticales de streams. Pago único desde \\$49-50 USD o \\$29/mes, sin costo por video (usa tu propio plan de IA). Sitio muy nuevo (nov 2026), comprar con cautela.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://creagoai.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "7. Diseño de interfaces",
+      "entries": [
+        {
+          "name": "Astryx (Meta)",
+          "url": "https://github.com/meta/astryx",
+          "description": "Sistema de diseño open source de Meta, totalmente personalizable y pensado para que personas y agentes de IA construyan interfaces. Más de 150 componentes accesibles para React, temas, modo oscuro, plantillas y CLI. Requiere React 19+ y está construido sobre StyleX. Licencia MIT, en beta.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/meta/astryx"
+            },
+            {
+              "label": "Documentación",
+              "url": "https://astryx.atmeta.com"
+            }
+          ]
+        },
+        {
+          "name": "UI/UX Pro Max Skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "description": "Skill de IA con inteligencia de diseño para construir interfaces profesionales en varias plataformas: estilos, paletas, tipografías y guías UX para agentes de código.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+            }
+          ]
+        },
+        {
+          "name": "Awesome <code>DESIGN.md</code>",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "Colección de archivos <code>DESIGN.md</code> analizados de sistemas de diseño de marcas conocidas; se copia uno al proyecto y el agente genera interfaces que coinciden con ese estilo.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/VoltAgent/awesome-design-md"
+            }
+          ]
+        },
+        {
+          "name": "Open Design",
+          "url": "https://github.com/nexu-io/open-design",
+          "description": "Espacio de trabajo colaborativo de diseño con IA, local y de código abierto, para crear motion, prototipos, sitios, apps, dashboards, presentaciones e imágenes.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/nexu-io/open-design"
+            }
+          ]
+        },
+        {
+          "name": "Taste Skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "description": "Skills que le dan gusto al agente de código: dirección de arte, imágenes de referencia y revisión en navegador, en vez de páginas genéricas de IA.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Leonxlnx/taste-skill"
+            }
+          ]
+        },
+        {
+          "name": "Impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "description": "Vocabulario de diseño para el agente de código: pulir, auditar y criticar interfaces para detectar el aspecto genérico de IA antes de publicar.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/pbakaus/impeccable"
+            }
+          ]
+        },
+        {
+          "name": "React Bits",
+          "url": "https://github.com/DavidHDev/react-bits",
+          "description": "Colección de componentes animados e interactivos para React, listos para copiar y pegar.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/DavidHDev/react-bits"
+            }
+          ]
+        },
+        {
+          "name": "Emil Kowalski's Skills",
+          "url": "https://github.com/emilkowalski/skills",
+          "description": "Skills de diseño e ingeniería de interfaces de Emil Kowalski (animación, microinteracciones y detalle visual) para agentes de código.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/emilkowalski/skills"
+            }
+          ]
+        },
+        {
+          "name": "Hallmark",
+          "url": "https://github.com/Nutlope/hallmark",
+          "description": "Skill anti AI slop para Claude Code, Cursor y Codex: evita que las interfaces generadas se vean genéricas.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Nutlope/hallmark"
+            }
+          ]
+        },
+        {
+          "name": "Google <code>DESIGN.md</code>",
+          "url": "https://github.com/google-labs-code/design.md",
+          "description": "Especificación de formato de Google Labs para describir una identidad visual a los agentes de código, con un sistema de diseño estructurado y persistente.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/google-labs-code/design.md"
+            }
+          ]
+        },
+        {
+          "name": "Magic UI",
+          "url": "https://github.com/magicuidesign/magicui",
+          "description": "Librería de componentes animados y efectos para copiar y pegar en apps React.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/magicuidesign/magicui"
+            }
+          ]
+        },
+        {
+          "name": "GSAP Skills",
+          "url": "https://github.com/greensock/gsap-skills",
+          "description": "Skills oficiales de GSAP que enseñan a los agentes de código a usar bien la plataforma de animación GreenSock.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/greensock/gsap-skills"
+            }
+          ]
+        },
+        {
+          "name": "Scroll World",
+          "url": "https://github.com/oso95/scroll-world",
+          "description": "Skill que convierte cualquier marca en una landing 3D navegable con scroll.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/oso95/scroll-world"
+            }
+          ]
+        },
+        {
+          "name": "Canvas UI",
+          "url": "https://github.com/DavidHDev/canvas-ui",
+          "description": "Librería de componentes creativos en canvas: HTML real con efectos WebGL encima, para React, Vue, Svelte y vanilla.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/DavidHDev/canvas-ui"
+            }
+          ]
+        },
+        {
+          "name": "Dimensional Drawing",
+          "url": "https://github.com/enesozturk/dimensional-drawing",
+          "description": "Crea dibujos dimensionales estilo Apple de componentes de interfaz.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/enesozturk/dimensional-drawing"
+            }
+          ]
+        },
+        {
+          "name": "Supahero",
+          "url": "https://supahero.io",
+          "description": "Galería curada de secciones hero de sitios web reales, con filtros por estilo (oscuro, minimalista, bento, 3D, video, tipográfico), para tomar referencias de la primera pantalla.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://supahero.io"
+            }
+          ]
+        },
+        {
+          "name": "MotionSites",
+          "url": "https://motionsites.ai",
+          "description": "Librería de prompts precisos para generar sitios animados con agentes de IA (Lovable, Bolt, Cursor, Claude Code): cada prompt especifica layout, tipografía, colores, tiempos de animación y comportamiento móvil, con vista previa en movimiento.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://motionsites.ai"
+            }
+          ]
+        },
+        {
+          "name": "<code>21st.dev</code>",
+          "url": "https://21st.dev",
+          "description": "Registro y marketplace de componentes de interfaz de la comunidad para React, Tailwind y shadcn, con vista previa en vivo; se instalan con un comando de la CLI de shadcn o copiando el prompt para un agente de IA.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://21st.dev"
+            }
+          ]
+        },
+        {
+          "name": "Originkit",
+          "url": "https://www.originkit.dev",
+          "description": "Librería de componentes animados e interactivos para sitios modernos (fondos WebGL, efectos de texto, galerías, botones), con vista previa ajustable y exportación a React, Framer o agentes de IA vía MCP.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.originkit.dev"
+            }
+          ]
+        },
+        {
+          "name": "SynthKit",
+          "url": "https://synthkit.dev",
+          "description": "Controles de sintetizador para React: teclas, knobs, faders, pads y displays que se ven, se mueven y se sienten como hardware real.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://synthkit.dev"
+            }
+          ]
+        },
+        {
+          "name": "PrettySites",
+          "url": "https://www.prettysites.io",
+          "description": "Diseños de sitios web completos con el prompt listo para constructores con IA (Lovable, Claude, Codex), código editable y assets de cada diseño (imágenes, video, modelos y fuentes).",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.prettysites.io"
+            }
+          ]
+        },
+        {
+          "name": "<code>navbar.gallery</code>",
+          "url": "https://www.navbar.gallery",
+          "description": "Galería de barras de navegación de sitios reales, capturadas en escritorio y móvil, ordenadas por tipo: dropdown, mega menú, pantalla completa, sidebar y más.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.navbar.gallery"
+            }
+          ]
+        },
+        {
+          "name": "Typewolf",
+          "url": "https://www.typewolf.com",
+          "description": "Combinaciones de fuentes tomadas de sitios reales, con capturas, nombres de las tipografías y enlaces para conseguirlas; sirve para elegir el par tipográfico de una landing.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.typewolf.com"
+            }
+          ]
+        },
+        {
+          "name": "<code>cta.gallery</code>",
+          "url": "https://cta.gallery",
+          "description": "Galería de llamadas a la acción de sitios reales: botones, formularios de registro, newsletter, precios y pop-ups, ordenadas por tipo e industria, para estudiar el texto y el diseño del botón.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://cta.gallery"
+            }
+          ]
+        },
+        {
+          "name": "<code>footer.design</code>",
+          "url": "https://www.footer.design",
+          "description": "Galería curada solo de footers, con filtros por estilo (tipográfico, animado, bold, grid, oscuro), para referencias de pie de página con tipografía grande.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.footer.design"
+            }
+          ]
+        },
+        {
+          "name": "Oversight Supply — Templates",
+          "url": "https://supply.madebyoversight.com/?collection=all",
+          "description": "Más de 170 plantillas de sitios web para Webflow, Framer, HTML y Claude, muchas marcadas como listas para IA.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://supply.madebyoversight.com/?collection=all"
+            }
+          ]
+        },
+        {
+          "name": "Oversight Supply — Sections",
+          "url": "https://supply.madebyoversight.com/sections",
+          "description": "Más de 70 secciones web interactivas: heroes de portafolio, scroll stories, precios, CTA y páginas 404.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://supply.madebyoversight.com/sections"
+            }
+          ]
+        },
+        {
+          "name": "Oversight Supply — Components",
+          "url": "https://supply.madebyoversight.com/components",
+          "description": "300 componentes React para dashboards y apps de IA, cada uno en un archivo .tsx en modo claro y oscuro; 30 gratis para copiar.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://supply.madebyoversight.com/components"
+            }
+          ]
+        },
+        {
+          "name": "Shipframe",
+          "url": "https://getshipframe.com",
+          "description": "Generador de capturas para App Store y Google Play desde el navegador: temas, marcos 3D y exportación en todos los tamaños en un ZIP. Gratis para probar, Pro \\$19 pago único.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://getshipframe.com"
+            }
+          ]
+        },
+        {
+          "name": "Fontshare",
+          "url": "https://fontshare.com",
+          "description": "Fuentes de Indian Type Foundry gratuitas para uso comercial, como Satoshi, Switzer y Clash Display, con filtros por estilo y peso.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://fontshare.com"
+            }
+          ]
+        },
+        {
+          "name": "Graphy",
+          "url": "https://graphy.dev/",
+          "description": "Convierte datos de hojas de cálculo en gráficas interactivas con IA; su SDK de React + agentes permite incrustar gráficas editables generadas por prompts en tu propio producto. SDK gratis para uso no comercial/small business, comercial con licencia.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://graphy.dev/"
+            }
+          ]
+        },
+        {
+          "name": "unslop (heydamir)",
+          "url": "https://github.com/heydamir/unslop",
+          "description": "Skill para Claude Code/Codex/Antigravity que audita interfaces vibecodeadas con aspecto genérico de IA (gradientes morados, glows, emojis) y las rediseña por pasadas como una revisión de diseñador. Licencia CC BY 4.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/heydamir/unslop"
+            }
+          ]
+        },
+        {
+          "name": "Appllama",
+          "url": "https://appllama.io",
+          "description": "Biblioteca de diseño de apps móviles top-grossing (principalmente iOS): pantallas reales, flujos de onboarding/paywall y patrones de UI con contexto de ingresos y descargas; freemium, con MCP para agentes en el plan Pro.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://appllama.io"
+            }
+          ]
+        },
+        {
+          "name": "appllama-skills",
+          "url": "https://github.com/Appllama/appllama-skills",
+          "description": "Repo oficial de Appllama con 2 skills de agente: appllama-usage, para investigar con el MCP de Appllama (requiere plan Pro), y appllama-app-design-skill, para construir pantallas Expo/React Native de calidad nativa verificadas en simulador. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Appllama/appllama-skills"
+            }
+          ]
+        },
+        {
+          "name": "21st MCP (antes Magic MCP)",
+          "url": "https://github.com/21st-dev/magic-mcp",
+          "description": "Servidor MCP oficial de [21st.dev](http://21st.dev) para Cursor, Claude Code, Windsurf y Codex: busca en 10,000+ componentes React/Tailwind, genera UI nueva con IA y publica los tuyos desde el editor; se instala con el CLI de 21st o como servidor HTTP con OAuth/API key en [21st.dev/mcp](http://21st.dev/mcp). Ojo: las API keys viejas de Magic fueron reseteadas.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/21st-dev/magic-mcp"
+            }
+          ]
+        },
+        {
+          "name": "Jiro.build",
+          "url": "https://jiro.build/",
+          "description": "Biblioteca de 1,900+ secciones y templates de landing con prompt listo para copiar y pegar en tu AI builder (Claude, Codex, Cursor, Lovable, Bolt, v0) para que reconstruya el diseño exacto, animaciones incluidas; tiene servidor MCP para agentes. Ojo: el post lo vende como gratis, pero el acceso completo es de pago (lifetime).",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://jiro.build/"
+            }
+          ]
+        },
+        {
+          "name": "header.design",
+          "url": "https://header.design",
+          "description": "Galería de 200+ secciones hero/header de sitios web por categoría (e-commerce, SaaS, agencia, portafolio, developer tools, restaurantes y más), para inspiración y referencia de primera pantalla.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://header.design"
+            }
+          ]
+        },
+        {
+          "name": "Wedoflow",
+          "url": "https://wedoflow.com",
+          "description": "Tienda/catálogo de 210+ templates premium de Webflow por vertical (SaaS, agencia, restaurante, arquitectura, finanzas), con precios por template o pase all-access; útil también como inspiración comparando cómo resuelven el mismo brief. De pago, no gratis.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://wedoflow.com"
+            }
+          ]
+        },
+        {
+          "name": "Landdding",
+          "url": "https://landdding.com",
+          "description": "Galería curada de landing pages reales de alta calidad, con votos, vistas y paleta de colores de cada diseño; inspiración para landings, con plan Pro opcional.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://landdding.com"
+            }
+          ]
+        },
+        {
+          "name": "Motionin (motionin.design)",
+          "url": "https://motionin.design",
+          "description": "Galería de secciones web animadas e interactivas (heroes, portafolios, carruseles, escenas inmersivas) con demos en vivo; cada sección se entrega como prompt + spec para que tu agente de código la reconstruya. Freemium: algunos ejemplos gratis, specs completas de pago. No confundir con la librería Motion.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://motionin.design"
+            }
+          ]
+        },
+        {
+          "name": "PrettySites Web Builder",
+          "url": "https://github.com/prettysites/web-builder",
+          "description": "Skill gratuita para Claude, Codex y Cursor: sitios con motion a partir de una spec, medios reales y revisión con capturas. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/prettysites/web-builder"
+            }
+          ]
+        },
+        {
+          "name": "frontend-design (anthropics/skills)",
+          "url": "https://github.com/anthropics/skills",
+          "description": "Skill oficial de Anthropic para diseño visual distintivo al crear o rehacer una UI: dirección estética, tipografía y decisiones que no se vean como plantilla.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/anthropics/skills"
+            }
+          ]
+        },
+        {
+          "name": "Figma skills for MCP",
+          "url": "https://help.figma.com/hc/en-us/articles/39166810751895-Figma-skills-for-MCP",
+          "description": "Skills oficiales de Figma para su servidor MCP: crear archivos, construir pantallas desde el design system y generar código desde un diseño.",
+          "links": [
+            {
+              "label": "Doc",
+              "url": "https://help.figma.com/hc/en-us/articles/39166810751895-Figma-skills-for-MCP"
+            }
+          ]
+        },
+        {
+          "name": "Neo Stitch (rtadewald)",
+          "url": "https://github.com/rtadewald/neo-stitch",
+          "description": "Canvas local de exploración visual que convierte prompts en imágenes, luego video y finalmente interfaces HTML aprobadas, con Claude Code y OpenRouter.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/rtadewald/neo-stitch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "8. Seguridad",
+      "entries": [
+        {
+          "name": "security-audit-skill (Cloudflare)",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "description": "Skill para agentes de código que convierte al agente en auditor de seguridad: audita todo el codebase de un proyecto, revisa cada cambio en CI contra esa auditoría y puede profundizar con un flujo de seis fases con agentes aislados que reproducen los hallazgos en un sandbox, con verificación independiente y hallazgos en formato legible por máquina. Ojo: revisa el código del proyecto, no escanea un sitio publicado por su URL. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/cloudflare/security-audit-skill"
+            }
+          ]
+        },
+        {
+          "name": "ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "description": "Sistema autónomo de pentesting con IA, autoalojado y agnóstico de modelo: un agente planificador reparte el objetivo y agentes trabajadores ejecutan herramientas reales, dejando cada hallazgo ligado a la petición y respuesta HTTP que lo prueba. Continuación comunitaria del ARTEX original de Autumn-27, cuyo repo fue borrado; usar solo contra sistemas propios o con autorización escrita. Licencia AGPL-3.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/BaaRai/ARTEX"
+            }
+          ]
+        },
+        {
+          "name": "TailRemote",
+          "url": "https://github.com/LewisOrton/tailremote",
+          "description": "Escritorio remoto gratuito y de código abierto de unos 0.5 MB: instalas el host en macOS, Windows u Omarchy y controlas la pantalla desde cualquier navegador por Tailscale o LAN, sin cuenta, sin app visora y sin servidor relay, hasta 120 fps. Licencia AGPL-3.0.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://tailremote.com"
+            },
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/LewisOrton/tailremote"
+            }
+          ]
+        },
+        {
+          "name": "SkillSpector (NVIDIA)",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "description": "Escáner de seguridad que analiza skills de agentes (Claude Code, Codex, MCP) antes de instalarlas buscando prompt injection, exfiltración de datos y riesgos de cadena de suministro. Licencia Apache-2.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/NVIDIA/SkillSpector"
+            }
+          ]
+        },
+        {
+          "name": "HexStrike AI MCP",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "description": "Servidor MCP que permite a agentes de IA ejecutar más de 150 herramientas de ciberseguridad para pentesting y bug bounty; solo para sistemas propios o con autorización.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/0x4m4/hexstrike-ai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "9. Modelos y plataformas de IA",
+      "entries": [
+        {
+          "name": "TimesFM (Google Research)",
+          "url": "https://github.com/google-research/timesfm",
+          "description": "Modelo fundacional preentrenado para pronóstico de series temporales sin entrenar uno propio: ventas, sensores, demanda, precios y demás datos en el tiempo. Código Apache-2.0; ojo, los pesos de TimesFM 3.0 autoalojados son solo para uso no comercial y no productivo, el uso comercial va por BigQuery ML.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/google-research/timesfm"
+            }
+          ]
+        },
+        {
+          "name": "fal.ai",
+          "url": "https://fal.ai/",
+          "description": "Plataforma de inferencia de medios generativos para desarrolladores: más de 1,500 modelos de imagen, video, audio y 3D con una sola API key, pago por uso, más despliegue serverless de modelos propios en GPU.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://fal.ai/"
+            }
+          ]
+        },
+        {
+          "name": "ComfyUI",
+          "url": "https://github.com/Comfy-Org/ComfyUI",
+          "description": "Motor de creación con IA por grafos de nodos para modelos de difusión: control total de modelo, parámetros y salida, con GUI, API y backend para correr en local o en la nube. Licencia GPL-3.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Comfy-Org/ComfyUI"
+            },
+            {
+              "label": "Sitio",
+              "url": "https://www.comfy.org/"
+            }
+          ]
+        },
+        {
+          "name": "Qwen4-Max (Alibaba)",
+          "url": "https://qwen.ai/blog?id=qwen4-max",
+          "description": "Modelo insignia de la familia Qwen4: MoE de 2.4 billones de parámetros totales con 71 mil millones activos por token, visión nativa y ventana de contexto de 1 millón de tokens, disponible por API en QwenCloud.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://qwen.ai/blog?id=qwen4-max"
+            }
+          ]
+        },
+        {
+          "name": "DeepSeek",
+          "url": "https://github.com/deepseek-ai",
+          "description": "Laboratorio de modelos de IA con chat web, app y API, y repos abiertos en GitHub con sus modelos y herramientas de inferencia.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.deepseek.com"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/deepseek-ai"
+            }
+          ]
+        },
+        {
+          "name": "One AI API Key (oneaiapikey)",
+          "url": "https://oneaiapikey.com/gateway",
+          "description": "Gateway LLM independiente: una sola API key compatible con OpenAI y Anthropic para llamar modelos de DeepSeek, GPT, Qwen, GLM, Nemotron y otros. Servicio nuevo/pequeño, probar con cautela.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://oneaiapikey.com/gateway"
+            }
+          ]
+        },
+        {
+          "name": "Inferway",
+          "url": "https://inferway.ai/",
+          "description": "Gateway de inferencia con una API key compatible con OpenAI para modelos multimodales de chat/código, imagen y video, con pago por uso. Servicio nuevo, probar con cautela.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://inferway.ai/"
+            }
+          ]
+        },
+        {
+          "name": "Malibu",
+          "url": "https://malibu.tech/docs/network/overview",
+          "description": "Router de IA privado compatible con OpenAI/Anthropic que enruta a nodos TEE (Intel TDX/NVIDIA Confidential Compute), modelos frontier y una pool comunitaria de Macs Apple Silicon. Pre-1.0, probar con cautela.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://malibu.tech/docs/network/overview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10. DevOps e infraestructura",
+      "entries": [
+        {
+          "name": "Linux",
+          "url": "https://www.linux.org",
+          "description": "Sistema operativo gratuito y de código abierto, base de casi todo servidor, nube y contenedor.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.linux.org"
+            }
+          ]
+        },
+        {
+          "name": "Docker",
+          "url": "https://www.docker.com",
+          "description": "Empaqueta una app con sus librerías y configuración en un contenedor que corre igual en cualquier máquina o servidor.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.docker.com"
+            }
+          ]
+        },
+        {
+          "name": "Kubernetes",
+          "url": "https://github.com/kubernetes/kubernetes",
+          "description": "Orquesta contenedores: decide dónde corren, cuántas copias mantener, los reinicia si fallan y reparte el tráfico.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://kubernetes.io"
+            },
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/kubernetes/kubernetes"
+            }
+          ]
+        },
+        {
+          "name": "Git",
+          "url": "https://git-scm.com",
+          "description": "Control de versiones distribuido: historial de cambios, ramas y vuelta a versiones anteriores sin perder código.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://git-scm.com"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com",
+          "description": "Alojamiento de repositorios Git para colaborar, revisar código y respaldar proyectos.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://github.com"
+            }
+          ]
+        },
+        {
+          "name": "GitHub Actions",
+          "url": "https://github.com/features/actions",
+          "description": "Automatización CI/CD dentro de GitHub: al subir código corre pruebas, compila, crea la imagen Docker y despliega.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://github.com/features/actions"
+            }
+          ]
+        },
+        {
+          "name": "Python",
+          "url": "https://www.python.org",
+          "description": "Lenguaje para scripts, automatización, APIs, datos, IA y herramientas de DevOps.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.python.org"
+            }
+          ]
+        },
+        {
+          "name": "AWS (Amazon Web Services)",
+          "url": "https://aws.amazon.com",
+          "description": "Nube de Amazon: servidores, bases de datos y almacenamiento rentados, con capa gratuita limitada.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://aws.amazon.com"
+            }
+          ]
+        },
+        {
+          "name": "Google Cloud (GCP)",
+          "url": "https://cloud.google.com",
+          "description": "Nube de Google: cómputo, bases de datos y servicios gestionados, con capa gratuita limitada.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://cloud.google.com"
+            }
+          ]
+        },
+        {
+          "name": "Microsoft Azure",
+          "url": "https://azure.microsoft.com",
+          "description": "Nube de Microsoft: cómputo, bases de datos y servicios gestionados, con capa gratuita limitada.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://azure.microsoft.com"
+            }
+          ]
+        },
+        {
+          "name": "Terraform",
+          "url": "https://github.com/hashicorp/terraform",
+          "description": "Infraestructura como código: describes servidores, redes y bases de datos en archivos y Terraform los crea, actualiza o borra.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.terraform.io"
+            },
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/hashicorp/terraform"
+            }
+          ]
+        },
+        {
+          "name": "Argo CD",
+          "url": "https://github.com/argoproj/argo-cd",
+          "description": "Entrega continua GitOps para Kubernetes: vigila el repositorio y aplica automáticamente lo que ahí se declara.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://argoproj.github.io/cd/"
+            },
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/argoproj/argo-cd"
+            }
+          ]
+        },
+        {
+          "name": "Flux",
+          "url": "https://github.com/fluxcd/flux2",
+          "description": "GitOps para Kubernetes: sincroniza el estado deseado declarado en Git con el clúster, sin aplicar cambios a mano.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://fluxcd.io"
+            },
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/fluxcd/flux2"
+            }
+          ]
+        },
+        {
+          "name": "Prometheus",
+          "url": "https://github.com/prometheus/prometheus",
+          "description": "Recolecta métricas de monitoreo: CPU, memoria, errores y latencia.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://prometheus.io"
+            },
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/prometheus/prometheus"
+            }
+          ]
+        },
+        {
+          "name": "Grafana",
+          "url": "https://github.com/grafana/grafana",
+          "description": "Grafica las métricas de Prometheus en tableros con alertas.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://grafana.com"
+            },
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/grafana/grafana"
+            }
+          ]
+        },
+        {
+          "name": "Uptime Kuma",
+          "url": "https://github.com/louislam/uptime-kuma",
+          "description": "Monitoreo autoalojado que revisa sitios y servicios, envía alertas por 90+ canales y publica páginas de estado. Licencia MIT. Ojo: [uptimekuma.co](http://uptimekuma.co) no es el sitio oficial.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/louislam/uptime-kuma"
+            },
+            {
+              "label": "Sitio",
+              "url": "https://uptime.kuma.pet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11. Stack web",
+      "entries": [
+        {
+          "name": "Cloudflare Pages",
+          "url": "https://www.cloudflare.com/en-ca/products/pages/",
+          "description": "Hosting y despliegue de sitios y apps full-stack desde Git en la red global de Cloudflare (el frontend del stack). Gratis: requests y ancho de banda ilimitados para estáticos, 500 builds/mes. Cloudflare ahora recomienda Workers para proyectos nuevos.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.cloudflare.com/en-ca/products/pages/"
+            }
+          ]
+        },
+        {
+          "name": "Cloudflare Workers",
+          "url": "https://www.cloudflare.com/en-gb/developer-platform/products/workers/",
+          "description": "Plataforma serverless para correr código backend/APIs en el edge, sin servidor que mantener. Gratis: 100,000 requests/día y 10 ms de CPU por invocación.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.cloudflare.com/en-gb/developer-platform/products/workers/"
+            }
+          ]
+        },
+        {
+          "name": "Resend",
+          "url": "https://resend.com/pricing",
+          "description": "API de correo transaccional (y marketing) para enviar emails desde tu app: confirmaciones, recibos, recuperación de contraseña. Gratis: 3,000 correos/mes, máx. 100/día.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://resend.com/pricing"
+            }
+          ]
+        },
+        {
+          "name": "Neon Postgres",
+          "url": "https://neon.com/pricing",
+          "description": "Postgres serverless con branching tipo Git, autoscaling y scale-to-zero; la capa de datos. Gratis permanente sin tarjeta: 100 proyectos, 1 GB de storage por proyecto; el cómputo se suspende tras 5 min sin uso.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://neon.com/pricing"
+            }
+          ]
+        },
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com/pricing",
+          "description": "Backend completo sobre Postgres: base de datos + auth + storage de archivos + Edge Functions + realtime en un solo servicio. Gratis: 2 proyectos activos, 500 MB de base de datos, 50,000 usuarios activos/mes; se pausa tras 1 semana sin actividad.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://supabase.com/pricing"
+            }
+          ]
+        },
+        {
+          "name": "Gemini Flash Lite (3.5)",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-flash-lite",
+          "description": "Modelo Flash-Lite vigente de Google (gemini-3.5-flash-lite, contexto de 1M de tokens) para tareas de IA rápidas y baratas de alto volumen; free tier en la Gemini API con límites por proyecto.",
+          "links": [
+            {
+              "label": "Doc",
+              "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-flash-lite"
+            }
+          ]
+        },
+        {
+          "name": "Cloudflare Workers AI",
+          "url": "https://developers.cloudflare.com/workers-ai/",
+          "description": "Inferencia de IA serverless en GPUs de Cloudflare (50+ modelos abiertos: LLMs, embeddings, Whisper, imágenes), invocable desde Workers/Pages o por API REST. Gratis: 10,000 Neurons/día.",
+          "links": [
+            {
+              "label": "Doc",
+              "url": "https://developers.cloudflare.com/workers-ai/"
+            }
+          ]
+        },
+        {
+          "name": "Oracle Cloud (OCI)",
+          "url": "https://www.oracle.com/cloud/free/",
+          "description": "Nube general (VMs, bases de datos, storage, red) útil como servidor/VPS propio dentro del stack. Always Free sin límite de tiempo (VMs AMD y Arm Ampere A1) más crédito de prueba.",
+          "links": [
+            {
+              "label": "Sitio",
+              "url": "https://www.oracle.com/cloud/free/"
+            }
+          ]
+        },
+        {
+          "name": "Medusa (medusajs)",
+          "url": "https://github.com/medusajs/medusa",
+          "description": "Plataforma open source de comercio, alternativa a Shopify, con framework de personalización para tiendas B2B/DTC, marketplaces y POS.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/medusajs/medusa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12. Trading y finanzas",
+      "entries": [
+        {
+          "name": "OpenBar",
+          "url": "https://github.com/margbug01/OpenBar",
+          "description": "Alternativa open source y nativa a TradingView para Windows y macOS: gráficos, Pine Script v5/v6, layouts, alertas y bar replay, sin login ni API key.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/margbug01/OpenBar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
