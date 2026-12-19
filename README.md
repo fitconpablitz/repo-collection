@@ -1,8 +1,8 @@
 # Repositorios de GitHub — colección de Pablo
 
-Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **162 entradas en 12 secciones.**
+Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **176 entradas en 13 secciones.**
 
-Última sincronización desde Notion: 2026-12-18. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
+Última sincronización desde Notion: 2026-12-19. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
 
 ## Índice
 
@@ -18,6 +18,7 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [10. DevOps e infraestructura](#10-devops-e-infraestructura) — 16
 - [11. Stack web](#11-stack-web) — 9
 - [12. Trading y finanzas](#12-trading-y-finanzas) — 1
+- [13. Iconos, símbolos y emoji para video](#13-iconos-símbolos-y-emoji-para-video) — 14
 
 ## 1. Descomponer y planear la animación
 
@@ -216,3 +217,22 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 ## 12. Trading y finanzas
 
 - [OpenBar](https://github.com/margbug01/OpenBar) — Alternativa open source y nativa a TradingView para Windows y macOS: gráficos, Pine Script v5/v6, layouts, alertas y bar replay, sin login ni API key.
+
+## 13. Iconos, símbolos y emoji para video
+
+Recursos para gráficos por código en video (estilos C póster cinético y A editorial): iconos SVG, fuentes de símbolos y emoji. Revisar siempre la licencia del set concreto antes de publicar.
+
+- [Font Awesome Free](https://fontawesome.com/license/free) — Iconos sólidos/regulares y de marcas en SVG y fuente; ideal para pictogramas grandes y reconocibles en pantalla. Licencia: iconos CC BY 4.0 (atribución requerida), fuentes SIL OFL 1.1, código MIT; los logos de marcas son marcas de sus dueños.
+- [Noto Sans Symbols](https://fonts.google.com/specimen/Noto+Sans+Symbols) — Fuente variable de símbolos Unicode (flechas, formas, operadores, dingbats) en 9 pesos; útil para flechas, checks y símbolos tipográficos sin generar imágenes. Licencia SIL OFL 1.1, sin atribución visible requerida.
+- [Noto Sans Symbols 2](https://fonts.google.com/noto) — Complemento con miles de símbolos adicionales (cartas, ajedrez, música, símbolos emoji monocromos y más). Licencia SIL OFL 1.1.
+- [Noto Color Emoji](https://fonts.google.com/noto/specimen/Noto+Color+Emoji) — Emoji a color de Google como fuente; reacciones y acentos visuales rápidos en captions y escenas. Licencia SIL OFL 1.1 (fuente); las imágenes del proyecto Noto Emoji son Apache 2.0.
+- [Lucide](https://lucide.dev) — Iconos de línea limpios en SVG (trazo 2px, rejilla 24px), muy consistentes para datos, listas y comparaciones. Licencia ISC (parte derivada de Feather, MIT); conservar el aviso de licencia en copias.
+- [Tabler Icons](https://tabler.io/icons) — Set enorme de iconos SVG outline y filled; cobertura amplísima para casi cualquier concepto de fitness/salud. Licencia MIT, sin crédito visible requerido.
+- [Phosphor Icons](https://phosphoricons.com) — Cada icono en 6 pesos (thin a duotone/fill); permite jerarquía visual sin cambiar de familia. Licencia MIT.
+- [Material Symbols](https://fonts.google.com/icons) — Iconos de Google como fuente variable (peso, relleno, grado, tamaño óptico) y SVG; muy buenos para símbolos de actividad, salud y UI. Licencia Apache 2.0.
+- [Iconify](https://iconify.design) — Buscador y API que unifica cientos de sets SVG con un solo formato; perfecto para encontrar un icono concreto rápido. Ojo: cada set conserva su propia licencia (MIT, Apache, CC BY, etc.), verificar por set.
+- [Bootstrap Icons](https://icons.getbootstrap.com/) — Más de 2,000 iconos SVG/sprite/fuente, sólidos y outline; funcionan sin Bootstrap. Licencia MIT.
+- [Heroicons](https://heroicons.com/) — Set pequeño y muy pulido de Tailwind Labs (outline, solid, mini, micro) en SVG. Licencia MIT.
+- [Simple Icons](https://simpleicons.org) — Logos de marcas en SVG monocromo para mencionar plataformas/herramientas. Proyecto CC0 1.0, pero cada logo sigue siendo marca de su dueño y algunos iconos tienen licencia propia: revisar guías de marca.
+- [OpenMoji](https://openmoji.org) — Emoji abiertos en SVG/PNG con estilo de contorno propio, color y monocromo. Licencia CC BY-SA 4.0: atribución requerida y compartir adaptaciones bajo la misma licencia.
+- [Twemoji](https://github.com/jdecked/twemoji) — Emoji planos a color en SVG/PNG (continuación mantenida del set de Twitter). Gráficos CC BY 4.0: atribución requerida; código MIT.

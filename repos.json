@@ -1,8 +1,8 @@
 {
   "title": "Repositorios de GitHub",
   "source": "Notion: Repositorios de GitHub",
-  "synced_at": "2026-12-18",
-  "total_entries": 162,
+  "synced_at": "2026-12-19",
+  "total_entries": 176,
   "sections": [
     {
       "name": "1. Descomponer y planear la animación",
@@ -1921,6 +1921,165 @@
             {
               "label": "Repositorio",
               "url": "https://github.com/margbug01/OpenBar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13. Iconos, símbolos y emoji para video",
+      "entries": [
+        {
+          "name": "Font Awesome Free",
+          "url": "https://fontawesome.com/license/free",
+          "description": "Iconos sólidos/regulares y de marcas en SVG y fuente; ideal para pictogramas grandes y reconocibles en pantalla. Licencia: iconos CC BY 4.0 (atribución requerida), fuentes SIL OFL 1.1, código MIT; los logos de marcas son marcas de sus dueños.",
+          "links": [
+            {
+              "label": "Licencia oficial",
+              "url": "https://fontawesome.com/license/free"
+            }
+          ]
+        },
+        {
+          "name": "Noto Sans Symbols",
+          "url": "https://fonts.google.com/specimen/Noto+Sans+Symbols",
+          "description": "Fuente variable de símbolos Unicode (flechas, formas, operadores, dingbats) en 9 pesos; útil para flechas, checks y símbolos tipográficos sin generar imágenes. Licencia SIL OFL 1.1, sin atribución visible requerida.",
+          "links": [
+            {
+              "label": "Google Fonts",
+              "url": "https://fonts.google.com/specimen/Noto+Sans+Symbols"
+            }
+          ]
+        },
+        {
+          "name": "Noto Sans Symbols 2",
+          "url": "https://fonts.google.com/noto",
+          "description": "Complemento con miles de símbolos adicionales (cartas, ajedrez, música, símbolos emoji monocromos y más). Licencia SIL OFL 1.1.",
+          "links": [
+            {
+              "label": "Colección Noto",
+              "url": "https://fonts.google.com/noto"
+            }
+          ]
+        },
+        {
+          "name": "Noto Color Emoji",
+          "url": "https://fonts.google.com/noto/specimen/Noto+Color+Emoji",
+          "description": "Emoji a color de Google como fuente; reacciones y acentos visuales rápidos en captions y escenas. Licencia SIL OFL 1.1 (fuente); las imágenes del proyecto Noto Emoji son Apache 2.0.",
+          "links": [
+            {
+              "label": "Google Fonts",
+              "url": "https://fonts.google.com/noto/specimen/Noto+Color+Emoji"
+            }
+          ]
+        },
+        {
+          "name": "Lucide",
+          "url": "https://lucide.dev",
+          "description": "Iconos de línea limpios en SVG (trazo 2px, rejilla 24px), muy consistentes para datos, listas y comparaciones. Licencia ISC (parte derivada de Feather, MIT); conservar el aviso de licencia en copias.",
+          "links": [
+            {
+              "label": "Sitio oficial",
+              "url": "https://lucide.dev"
+            }
+          ]
+        },
+        {
+          "name": "Tabler Icons",
+          "url": "https://tabler.io/icons",
+          "description": "Set enorme de iconos SVG outline y filled; cobertura amplísima para casi cualquier concepto de fitness/salud. Licencia MIT, sin crédito visible requerido.",
+          "links": [
+            {
+              "label": "Sitio oficial",
+              "url": "https://tabler.io/icons"
+            }
+          ]
+        },
+        {
+          "name": "Phosphor Icons",
+          "url": "https://phosphoricons.com",
+          "description": "Cada icono en 6 pesos (thin a duotone/fill); permite jerarquía visual sin cambiar de familia. Licencia MIT.",
+          "links": [
+            {
+              "label": "Sitio oficial",
+              "url": "https://phosphoricons.com"
+            }
+          ]
+        },
+        {
+          "name": "Material Symbols",
+          "url": "https://fonts.google.com/icons",
+          "description": "Iconos de Google como fuente variable (peso, relleno, grado, tamaño óptico) y SVG; muy buenos para símbolos de actividad, salud y UI. Licencia Apache 2.0.",
+          "links": [
+            {
+              "label": "Google Fonts Icons",
+              "url": "https://fonts.google.com/icons"
+            }
+          ]
+        },
+        {
+          "name": "Iconify",
+          "url": "https://iconify.design",
+          "description": "Buscador y API que unifica cientos de sets SVG con un solo formato; perfecto para encontrar un icono concreto rápido. Ojo: cada set conserva su propia licencia (MIT, Apache, CC BY, etc.), verificar por set.",
+          "links": [
+            {
+              "label": "Sitio oficial",
+              "url": "https://iconify.design"
+            }
+          ]
+        },
+        {
+          "name": "Bootstrap Icons",
+          "url": "https://icons.getbootstrap.com/",
+          "description": "Más de 2,000 iconos SVG/sprite/fuente, sólidos y outline; funcionan sin Bootstrap. Licencia MIT.",
+          "links": [
+            {
+              "label": "Sitio oficial",
+              "url": "https://icons.getbootstrap.com/"
+            }
+          ]
+        },
+        {
+          "name": "Heroicons",
+          "url": "https://heroicons.com/",
+          "description": "Set pequeño y muy pulido de Tailwind Labs (outline, solid, mini, micro) en SVG. Licencia MIT.",
+          "links": [
+            {
+              "label": "Sitio oficial",
+              "url": "https://heroicons.com/"
+            }
+          ]
+        },
+        {
+          "name": "Simple Icons",
+          "url": "https://simpleicons.org",
+          "description": "Logos de marcas en SVG monocromo para mencionar plataformas/herramientas. Proyecto CC0 1.0, pero cada logo sigue siendo marca de su dueño y algunos iconos tienen licencia propia: revisar guías de marca.",
+          "links": [
+            {
+              "label": "Sitio oficial",
+              "url": "https://simpleicons.org"
+            }
+          ]
+        },
+        {
+          "name": "OpenMoji",
+          "url": "https://openmoji.org",
+          "description": "Emoji abiertos en SVG/PNG con estilo de contorno propio, color y monocromo. Licencia CC BY-SA 4.0: atribución requerida y compartir adaptaciones bajo la misma licencia.",
+          "links": [
+            {
+              "label": "Sitio oficial",
+              "url": "https://openmoji.org"
+            }
+          ]
+        },
+        {
+          "name": "Twemoji",
+          "url": "https://github.com/jdecked/twemoji",
+          "description": "Emoji planos a color en SVG/PNG (continuación mantenida del set de Twitter). Gráficos CC BY 4.0: atribución requerida; código MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/jdecked/twemoji"
             }
           ]
         }
