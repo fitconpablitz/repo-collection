@@ -1,24 +1,25 @@
 # Repositorios de GitHub — colección de Pablo
 
-Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **176 entradas en 13 secciones.**
+Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **192 entradas en 14 secciones.**
 
-Última sincronización desde Notion: 2026-12-19. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
+Última sincronización desde Notion: 2026-12-20. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
 
 ## Índice
 
 - [1. Descomponer y planear la animación](#1-descomponer-y-planear-la-animación) — 6
-- [2. Ilustración y animación por código](#2-ilustración-y-animación-por-código) — 26
+- [2. Ilustración y animación por código](#2-ilustración-y-animación-por-código) — 31
 - [3. Partículas, 3D y postproducción](#3-partículas-3d-y-postproducción) — 12
 - [4. Música, voz y subtítulos](#4-música-voz-y-subtítulos) — 9
-- [5. Guías de IA y exportación](#5-guías-de-ia-y-exportación) — 16
+- [5. Guías de IA y exportación](#5-guías-de-ia-y-exportación) — 21
 - [6. Prospección y clientes](#6-prospección-y-clientes) — 9
-- [7. Diseño de interfaces](#7-diseño-de-interfaces) — 44
-- [8. Seguridad](#8-seguridad) — 6
-- [9. Modelos y plataformas de IA](#9-modelos-y-plataformas-de-ia) — 8
+- [7. Diseño de interfaces](#7-diseño-de-interfaces) — 45
+- [8. Seguridad](#8-seguridad) — 8
+- [9. Modelos y plataformas de IA](#9-modelos-y-plataformas-de-ia) — 10
 - [10. DevOps e infraestructura](#10-devops-e-infraestructura) — 16
 - [11. Stack web](#11-stack-web) — 9
 - [12. Trading y finanzas](#12-trading-y-finanzas) — 1
 - [13. Iconos, símbolos y emoji para video](#13-iconos-símbolos-y-emoji-para-video) — 14
+- [14. Apps y media](#14-apps-y-media) — 1
 
 ## 1. Descomponer y planear la animación
 
@@ -57,6 +58,11 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [/stick-figure (artemnovitckii/claude-animation-skills)](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/stick-figure/SKILL.md) — Skill que genera un reel explainer 9:16 de 30-45 s con personajes stick-figure animados en código, voz, captions, música y efectos.
 - [/map-route (artemnovitckii/claude-animation-skills)](https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/map-route) — Skill que genera una animación de mapa 3D para reel: ruta que se dibuja sola con la cámara siguiéndola, pin y tarjeta de ETA.
 - [/breakdown (artemnovitckii/claude-animation-skills)](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/breakdown/SKILL.md) — Skill que genera una animación 3D tipo exploded view para reel: un teléfono se desarma capa por capa con líneas y etiquetas.
+- [claude-animated-shorts (mromidev)](https://github.com/mromidev/claude-animated-shorts) — Skill gratuita de Claude para shorts animados de historia virales: personajes 2D en un mundo 3D con three.js + Remotion. Licencia MIT.
+- [explainer-video (doorlessai)](https://github.com/doorlessai/explainer-video) — Skill que recrea en código puro Three.js/Canvas los estilos visuales de 100+ canales virales de YouTube 3D/animación (Vox, Kurzgesagt, Fern, 3Blue1Brown) sin costo de video con IA. Licencia MIT.
+- [papercraft (xikhar)](https://github.com/xikhar/papercraft) — Skill para construir juegos, escenas interactivas, páginas y animaciones en estilo papercraft pop-up hecho a mano; renderiza stills y MP4 en 16:9, 9:16 y otros formatos. Licencia MIT.
+- [mg-styles-15 (Vincentwei1021)](https://github.com/Vincentwei1021/mg-styles-15) — 15 estilos de motion design hechos por Claude Opus 5.5 escribiendo código desde un prompt: ver las películas, copiar los prompts y leer el código fuente completo. Licencia MIT.
+- [PDoomVideo (JohnHeibel)](https://github.com/JohnHeibel/PDoomVideo) — Código fuente del video musical «I'm Upping My P(doom)» hecho con Claude Opus 5.5. Sin licencia declarada en el repo.
 
 ## 3. Partículas, 3D y postproducción
 
@@ -103,6 +109,11 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [system_prompts_leaks (asgeirtj)](https://github.com/asgeirtj/system_prompts_leaks) — carpeta Anthropic — Archivo actualizado a diario con los system prompts filtrados/publicados de Claude ([claude.ai](http://claude.ai) y Claude Code, carpeta Anthropic) y de ChatGPT, Gemini, Cursor, Copilot y 30+ herramientas más; útil como referencia de cómo estructuran sus agentes. Licencia CC0-1.0.
 - [DeskDive](https://github.com/lymvista/DeskDive) — Alternativa open source en Rust a OpenAI Skydive para controlar el escritorio con modelos de IA, con servidor MCP por stdio.
 - [OpenBot (CopilotKit)](https://github.com/CopilotKit/openbot) — Workspace open source y self-hostable de compañeros de IA con su propio entorno, compatible con cualquier agente, modelo y herramienta.
+- [agent-browser (vercel-labs)](https://github.com/vercel-labs/agent-browser) — CLI de automatización de navegador para agentes de IA. Licencia Apache-2.0.
+- [agent-memory (tigerless-labs)](https://github.com/tigerless-labs/agent-memory) — Runtime de memoria a largo plazo para agentes: Markdown plano como fuente de verdad, recuperación local rankeada y capa de consolidación en reposo; Claude Code y Codex comparten un almacén, sin API key. Licencia MIT.
+- [scientific-agent-skills (K-Dense-AI)](https://github.com/K-Dense-AI/scientific-agent-skills) — Biblioteca de skills científicas para agentes: 177 skills validadas y 100+ bases de datos de biología, química, medicina y descubrimiento de fármacos. Licencia MIT.
+- [OpenViking (volcengine)](https://github.com/volcengine/OpenViking) — Base de datos de contexto autoevolutiva para agentes: unifica memoria, RAG de conocimiento y skills. Licencia AGPL-3.0.
+- [awesome-harness-engineering (ai-boost)](https://github.com/ai-boost/awesome-harness-engineering) — Lista curada de harness engineering para agentes de IA: herramientas, patrones, evals, memoria, MCP, permisos, observabilidad y orquestación.
 
 ## 6. Prospección y clientes
 
@@ -162,6 +173,7 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [frontend-design (anthropics/skills)](https://github.com/anthropics/skills) — Skill oficial de Anthropic para diseño visual distintivo al crear o rehacer una UI: dirección estética, tipografía y decisiones que no se vean como plantilla.
 - [Figma skills for MCP](https://help.figma.com/hc/en-us/articles/39166810751895-Figma-skills-for-MCP) — Skills oficiales de Figma para su servidor MCP: crear archivos, construir pantallas desde el design system y generar código desde un diseño.
 - [Neo Stitch (rtadewald)](https://github.com/rtadewald/neo-stitch) — Canvas local de exploración visual que convierte prompts en imágenes, luego video y finalmente interfaces HTML aprobadas, con Claude Code y OpenRouter.
+- [diagram-design (cathrynlavery)](https://github.com/cathrynlavery/diagram-design) — Skill de diseño editorial de diagramas para agentes de código: 54 tipos de diagrama en HTML+SVG autocontenido, sin sombras. Licencia MIT.
 
 ## 8. Seguridad
 
@@ -171,6 +183,8 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [SkillSpector (NVIDIA)](https://github.com/NVIDIA/SkillSpector) — Escáner de seguridad que analiza skills de agentes (Claude Code, Codex, MCP) antes de instalarlas buscando prompt injection, exfiltración de datos y riesgos de cadena de suministro. Licencia Apache-2.0.
 - [HexStrike AI MCP](https://github.com/0x4m4/hexstrike-ai) — Servidor MCP que permite a agentes de IA ejecutar más de 150 herramientas de ciberseguridad para pentesting y bug bounty; solo para sistemas propios o con autorización.
 - [claude-red (SnailSploit)](https://github.com/SnailSploit/Claude-Red) — Biblioteca curada de skills de seguridad ofensiva para el sistema de skills de Claude: cada skill es un SKILL.md con metodología experta por superficie de ataque (SQLi, shellcode, evasión EDR, desarrollo de exploits, etc.) para red team autorizado, bug bounty, investigación de seguridad y CTF; solo para sistemas propios o con autorización. Licencia MIT.
+- [cybersecurity-skills (briiirussell)](https://github.com/briiirussell/cybersecurity-skills) — Skills de ciberseguridad para agentes de código (Claude Code, Cursor, Codex): auditorías y pentesting; solo sistemas propios o con autorización. Licencia MIT.
+- [strix (usestrix)](https://github.com/usestrix/strix) — Herramienta open source de pentesting con IA para encontrar y corregir vulnerabilidades de tu app; solo sistemas propios o con autorización. Licencia Apache-2.0.
 
 ## 9. Modelos y plataformas de IA
 
@@ -182,6 +196,8 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [One AI API Key (oneaiapikey)](https://oneaiapikey.com/gateway) — Gateway LLM independiente: una sola API key compatible con OpenAI y Anthropic para llamar modelos de DeepSeek, GPT, Qwen, GLM, Nemotron y otros. Servicio nuevo/pequeño, probar con cautela.
 - [Inferway](https://inferway.ai/) — Gateway de inferencia con una API key compatible con OpenAI para modelos multimodales de chat/código, imagen y video, con pago por uso. Servicio nuevo, probar con cautela.
 - [Malibu](https://malibu.tech/docs/network/overview) — Router de IA privado compatible con OpenAI/Anthropic que enruta a nodos TEE (Intel TDX/NVIDIA Confidential Compute), modelos frontier y una pool comunitaria de Macs Apple Silicon. Pre-1.0, probar con cautela.
+- [free-llm-apis (mnfst/awesome-free-llm-apis)](https://github.com/mnfst/awesome-free-llm-apis) — Lista y skill de APIs de LLM con tier gratuito permanente: cómo obtener y configurar las API keys. Licencia CC0-1.0.
+- [MiroFish (666ghj)](https://github.com/666ghj/MiroFish) — Motor de inteligencia de enjambre multiagente para simular escenarios y predecir resultados. Licencia AGPL-3.0.
 
 ## 10. DevOps e infraestructura
 
@@ -236,3 +252,7 @@ Recursos para gráficos por código en video (estilos C póster cinético y A ed
 - [Simple Icons](https://simpleicons.org) — Logos de marcas en SVG monocromo para mencionar plataformas/herramientas. Proyecto CC0 1.0, pero cada logo sigue siendo marca de su dueño y algunos iconos tienen licencia propia: revisar guías de marca.
 - [OpenMoji](https://openmoji.org) — Emoji abiertos en SVG/PNG con estilo de contorno propio, color y monocromo. Licencia CC BY-SA 4.0: atribución requerida y compartir adaptaciones bajo la misma licencia.
 - [Twemoji](https://github.com/jdecked/twemoji) — Emoji planos a color en SVG/PNG (continuación mantenida del set de Twitter). Gráficos CC BY 4.0: atribución requerida; código MIT.
+
+## 14. Apps y media
+
+- [open-tv (Fredolx)](https://github.com/Fredolx/open-tv) — App IPTV multiplataforma ultrarrápida (ahora Fred TV): importa canales M3U/Xtream, graba y re-transmite; tú aportas la fuente de canales. Licencia GPL-2.0.

@@ -1,8 +1,8 @@
 {
   "title": "Repositorios de GitHub",
   "source": "Notion: Repositorios de GitHub",
-  "synced_at": "2026-12-19",
-  "total_entries": 176,
+  "synced_at": "2026-12-20",
+  "total_entries": 192,
   "sections": [
     {
       "name": "1. Descomponer y planear la animación",
@@ -365,6 +365,61 @@
             {
               "label": "Skill",
               "url": "https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/breakdown/SKILL.md"
+            }
+          ]
+        },
+        {
+          "name": "claude-animated-shorts (mromidev)",
+          "url": "https://github.com/mromidev/claude-animated-shorts",
+          "description": "Skill gratuita de Claude para shorts animados de historia virales: personajes 2D en un mundo 3D con three.js + Remotion. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/mromidev/claude-animated-shorts"
+            }
+          ]
+        },
+        {
+          "name": "explainer-video (doorlessai)",
+          "url": "https://github.com/doorlessai/explainer-video",
+          "description": "Skill que recrea en código puro Three.js/Canvas los estilos visuales de 100+ canales virales de YouTube 3D/animación (Vox, Kurzgesagt, Fern, 3Blue1Brown) sin costo de video con IA. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/doorlessai/explainer-video"
+            }
+          ]
+        },
+        {
+          "name": "papercraft (xikhar)",
+          "url": "https://github.com/xikhar/papercraft",
+          "description": "Skill para construir juegos, escenas interactivas, páginas y animaciones en estilo papercraft pop-up hecho a mano; renderiza stills y MP4 en 16:9, 9:16 y otros formatos. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/xikhar/papercraft"
+            }
+          ]
+        },
+        {
+          "name": "mg-styles-15 (Vincentwei1021)",
+          "url": "https://github.com/Vincentwei1021/mg-styles-15",
+          "description": "15 estilos de motion design hechos por Claude Opus 5.5 escribiendo código desde un prompt: ver las películas, copiar los prompts y leer el código fuente completo. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Vincentwei1021/mg-styles-15"
+            }
+          ]
+        },
+        {
+          "name": "PDoomVideo (JohnHeibel)",
+          "url": "https://github.com/JohnHeibel/PDoomVideo",
+          "description": "Código fuente del video musical «I'm Upping My P(doom)» hecho con Claude Opus 5.5. Sin licencia declarada en el repo.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/JohnHeibel/PDoomVideo"
             }
           ]
         }
@@ -811,6 +866,61 @@
             {
               "label": "Repositorio",
               "url": "https://github.com/CopilotKit/openbot"
+            }
+          ]
+        },
+        {
+          "name": "agent-browser (vercel-labs)",
+          "url": "https://github.com/vercel-labs/agent-browser",
+          "description": "CLI de automatización de navegador para agentes de IA. Licencia Apache-2.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/vercel-labs/agent-browser"
+            }
+          ]
+        },
+        {
+          "name": "agent-memory (tigerless-labs)",
+          "url": "https://github.com/tigerless-labs/agent-memory",
+          "description": "Runtime de memoria a largo plazo para agentes: Markdown plano como fuente de verdad, recuperación local rankeada y capa de consolidación en reposo; Claude Code y Codex comparten un almacén, sin API key. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/tigerless-labs/agent-memory"
+            }
+          ]
+        },
+        {
+          "name": "scientific-agent-skills (K-Dense-AI)",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+          "description": "Biblioteca de skills científicas para agentes: 177 skills validadas y 100+ bases de datos de biología, química, medicina y descubrimiento de fármacos. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+            }
+          ]
+        },
+        {
+          "name": "OpenViking (volcengine)",
+          "url": "https://github.com/volcengine/OpenViking",
+          "description": "Base de datos de contexto autoevolutiva para agentes: unifica memoria, RAG de conocimiento y skills. Licencia AGPL-3.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/volcengine/OpenViking"
+            }
+          ]
+        },
+        {
+          "name": "awesome-harness-engineering (ai-boost)",
+          "url": "https://github.com/ai-boost/awesome-harness-engineering",
+          "description": "Lista curada de harness engineering para agentes de IA: herramientas, patrones, evals, memoria, MCP, permisos, observabilidad y orquestación.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/ai-boost/awesome-harness-engineering"
             }
           ]
         }
@@ -1418,6 +1528,17 @@
               "url": "https://github.com/rtadewald/neo-stitch"
             }
           ]
+        },
+        {
+          "name": "diagram-design (cathrynlavery)",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Skill de diseño editorial de diagramas para agentes de código: 54 tipos de diagrama en HTML+SVG autocontenido, sin sombras. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/cathrynlavery/diagram-design"
+            }
+          ]
         }
       ]
     },
@@ -1491,6 +1612,28 @@
             {
               "label": "Repositorio",
               "url": "https://github.com/SnailSploit/Claude-Red"
+            }
+          ]
+        },
+        {
+          "name": "cybersecurity-skills (briiirussell)",
+          "url": "https://github.com/briiirussell/cybersecurity-skills",
+          "description": "Skills de ciberseguridad para agentes de código (Claude Code, Cursor, Codex): auditorías y pentesting; solo sistemas propios o con autorización. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/briiirussell/cybersecurity-skills"
+            }
+          ]
+        },
+        {
+          "name": "strix (usestrix)",
+          "url": "https://github.com/usestrix/strix",
+          "description": "Herramienta open source de pentesting con IA para encontrar y corregir vulnerabilidades de tu app; solo sistemas propios o con autorización. Licencia Apache-2.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/usestrix/strix"
             }
           ]
         }
@@ -1592,6 +1735,28 @@
             {
               "label": "Sitio",
               "url": "https://malibu.tech/docs/network/overview"
+            }
+          ]
+        },
+        {
+          "name": "free-llm-apis (mnfst/awesome-free-llm-apis)",
+          "url": "https://github.com/mnfst/awesome-free-llm-apis",
+          "description": "Lista y skill de APIs de LLM con tier gratuito permanente: cómo obtener y configurar las API keys. Licencia CC0-1.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/mnfst/awesome-free-llm-apis"
+            }
+          ]
+        },
+        {
+          "name": "MiroFish (666ghj)",
+          "url": "https://github.com/666ghj/MiroFish",
+          "description": "Motor de inteligencia de enjambre multiagente para simular escenarios y predecir resultados. Licencia AGPL-3.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/666ghj/MiroFish"
             }
           ]
         }
@@ -2080,6 +2245,22 @@
             {
               "label": "Repositorio",
               "url": "https://github.com/jdecked/twemoji"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14. Apps y media",
+      "entries": [
+        {
+          "name": "open-tv (Fredolx)",
+          "url": "https://github.com/Fredolx/open-tv",
+          "description": "App IPTV multiplataforma ultrarrápida (ahora Fred TV): importa canales M3U/Xtream, graba y re-transmite; tú aportas la fuente de canales. Licencia GPL-2.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Fredolx/open-tv"
             }
           ]
         }
