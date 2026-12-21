@@ -1,8 +1,8 @@
 # Repositorios de GitHub — colección de Pablo
 
-Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **192 entradas en 14 secciones.**
+Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **193 entradas en 14 secciones.**
 
-Última sincronización desde Notion: 2026-12-20. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
+Última sincronización desde Notion: 2026-12-21. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
 
 ## Índice
 
@@ -12,7 +12,7 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [4. Música, voz y subtítulos](#4-música-voz-y-subtítulos) — 9
 - [5. Guías de IA y exportación](#5-guías-de-ia-y-exportación) — 21
 - [6. Prospección y clientes](#6-prospección-y-clientes) — 9
-- [7. Diseño de interfaces](#7-diseño-de-interfaces) — 45
+- [7. Diseño de interfaces](#7-diseño-de-interfaces) — 46
 - [8. Seguridad](#8-seguridad) — 8
 - [9. Modelos y plataformas de IA](#9-modelos-y-plataformas-de-ia) — 10
 - [10. DevOps e infraestructura](#10-devops-e-infraestructura) — 16
@@ -146,6 +146,7 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [Dimensional Drawing](https://github.com/enesozturk/dimensional-drawing) — Crea dibujos dimensionales estilo Apple de componentes de interfaz.
 - [Supahero](https://supahero.io) — Galería curada de secciones hero de sitios web reales, con filtros por estilo (oscuro, minimalista, bento, 3D, video, tipográfico), para tomar referencias de la primera pantalla.
 - [MotionSites](https://motionsites.ai) — Librería de prompts precisos para generar sitios animados con agentes de IA (Lovable, Bolt, Cursor, Claude Code): cada prompt especifica layout, tipografía, colores, tiempos de animación y comportamiento móvil, con vista previa en movimiento.
+- [Walk-In Skill (Motionsites-AI)](https://github.com/Motionsites-AI/walk-in-skill) — Skill gratuita para Claude Code, Codex y Cursor que construye sitios web que se recorren con scroll como si entraras al lugar: la película sigue el scroll fotograma a fotograma, hacia adelante y hacia atrás. Incluye seis sitios open source completos (panadería, gimnasio, galería, casa de té, barbería y torre) con su código, imágenes, films y el prompt exacto que construye cada uno. Licencia MIT.
 - [<code>21st.dev</code>](https://21st.dev) — Registro y marketplace de componentes de interfaz de la comunidad para React, Tailwind y shadcn, con vista previa en vivo; se instalan con un comando de la CLI de shadcn o copiando el prompt para un agente de IA.
 - [Originkit](https://www.originkit.dev) — Librería de componentes animados e interactivos para sitios modernos (fondos WebGL, efectos de texto, galerías, botones), con vista previa ajustable y exportación a React, Framer o agentes de IA vía MCP.
 - [SynthKit](https://synthkit.dev) — Controles de sintetizador para React: teclas, knobs, faders, pads y displays que se ven, se mueven y se sienten como hardware real.

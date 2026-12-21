@@ -1,8 +1,8 @@
 {
   "title": "Repositorios de GitHub",
   "source": "Notion: Repositorios de GitHub",
-  "synced_at": "2026-12-20",
-  "total_entries": 192,
+  "synced_at": "2026-12-21",
+  "total_entries": 193,
   "sections": [
     {
       "name": "1. Descomponer y planear la animación",
@@ -1229,6 +1229,17 @@
             {
               "label": "Sitio",
               "url": "https://motionsites.ai"
+            }
+          ]
+        },
+        {
+          "name": "Walk-In Skill (Motionsites-AI)",
+          "url": "https://github.com/Motionsites-AI/walk-in-skill",
+          "description": "Skill gratuita para Claude Code, Codex y Cursor que construye sitios web que se recorren con scroll como si entraras al lugar: la película sigue el scroll fotograma a fotograma, hacia adelante y hacia atrás. Incluye seis sitios open source completos (panadería, gimnasio, galería, casa de té, barbería y torre) con su código, imágenes, films y el prompt exacto que construye cada uno. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Motionsites-AI/walk-in-skill"
             }
           ]
         },
