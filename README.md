@@ -1,8 +1,8 @@
 # Repositorios de GitHub — colección de Pablo
 
-Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **193 entradas en 14 secciones.**
+Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **194 entradas en 14 secciones.**
 
-Última sincronización desde Notion: 2026-12-21. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
+Última sincronización desde Notion: 2026-12-24. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
 
 ## Índice
 
@@ -15,7 +15,7 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [7. Diseño de interfaces](#7-diseño-de-interfaces) — 46
 - [8. Seguridad](#8-seguridad) — 8
 - [9. Modelos y plataformas de IA](#9-modelos-y-plataformas-de-ia) — 10
-- [10. DevOps e infraestructura](#10-devops-e-infraestructura) — 16
+- [10. DevOps e infraestructura](#10-devops-e-infraestructura) — 17
 - [11. Stack web](#11-stack-web) — 9
 - [12. Trading y finanzas](#12-trading-y-finanzas) — 1
 - [13. Iconos, símbolos y emoji para video](#13-iconos-símbolos-y-emoji-para-video) — 14
@@ -218,6 +218,7 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [Prometheus](https://github.com/prometheus/prometheus) — Recolecta métricas de monitoreo: CPU, memoria, errores y latencia. [Sitio](https://prometheus.io)
 - [Grafana](https://github.com/grafana/grafana) — Grafica las métricas de Prometheus en tableros con alertas. [Sitio](https://grafana.com)
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) — Monitoreo autoalojado que revisa sitios y servicios, envía alertas por 90+ canales y publica páginas de estado. Licencia MIT. Ojo: [uptimekuma.co](http://uptimekuma.co) no es el sitio oficial. [Sitio](https://uptime.kuma.pet)
+- [WSM (mxhm11cr / Leminos)](https://github.com/mxhm11cr/WSM) — Windows Subsystem for macOS: corre macOS Tahoe en una VM oculta (QEMU + Windows Hypervisor Platform) y muestra cada app de Mac como ventana individual en Windows, con Xcode e iOS Simulator soportados; modo escritorio completo opcional. Licencia Apache-2.0. Ojo: instalador sin firmar y la licencia de macOS limita su uso a hardware Apple.
 
 ## 11. Stack web
 

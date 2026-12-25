@@ -1,8 +1,8 @@
 {
   "title": "Repositorios de GitHub",
   "source": "Notion: Repositorios de GitHub",
-  "synced_at": "2026-12-21",
-  "total_entries": 193,
+  "synced_at": "2026-12-24",
+  "total_entries": 194,
   "sections": [
     {
       "name": "1. Descomponer y planear la animación",
@@ -1977,6 +1977,17 @@
             {
               "label": "Sitio",
               "url": "https://uptime.kuma.pet"
+            }
+          ]
+        },
+        {
+          "name": "WSM (mxhm11cr / Leminos)",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "description": "Windows Subsystem for macOS: corre macOS Tahoe en una VM oculta (QEMU + Windows Hypervisor Platform) y muestra cada app de Mac como ventana individual en Windows, con Xcode e iOS Simulator soportados; modo escritorio completo opcional. Licencia Apache-2.0. Ojo: instalador sin firmar y la licencia de macOS limita su uso a hardware Apple.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/mxhm11cr/WSM"
             }
           ]
         }
