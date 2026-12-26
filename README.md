@@ -1,13 +1,13 @@
 # Repositorios de GitHub — colección de Pablo
 
-Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **194 entradas en 14 secciones.**
+Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills, herramientas y sitios que Pablo va guardando, agrupados por función con una descripción breve en español. **198 entradas en 14 secciones.**
 
-Última sincronización desde Notion: 2026-12-24. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
+Última sincronización desde Notion: 2026-12-26. La versión estructurada para lectura programática está en [`repos.json`](repos.json).
 
 ## Índice
 
 - [1. Descomponer y planear la animación](#1-descomponer-y-planear-la-animación) — 6
-- [2. Ilustración y animación por código](#2-ilustración-y-animación-por-código) — 31
+- [2. Ilustración y animación por código](#2-ilustración-y-animación-por-código) — 35
 - [3. Partículas, 3D y postproducción](#3-partículas-3d-y-postproducción) — 12
 - [4. Música, voz y subtítulos](#4-música-voz-y-subtítulos) — 9
 - [5. Guías de IA y exportación](#5-guías-de-ia-y-exportación) — 21
@@ -63,6 +63,10 @@ Espejo de la página de Notion «Repositorios de GitHub»: repositorios, skills,
 - [papercraft (xikhar)](https://github.com/xikhar/papercraft) — Skill para construir juegos, escenas interactivas, páginas y animaciones en estilo papercraft pop-up hecho a mano; renderiza stills y MP4 en 16:9, 9:16 y otros formatos. Licencia MIT.
 - [mg-styles-15 (Vincentwei1021)](https://github.com/Vincentwei1021/mg-styles-15) — 15 estilos de motion design hechos por Claude Opus 5.5 escribiendo código desde un prompt: ver las películas, copiar los prompts y leer el código fuente completo. Licencia MIT.
 - [PDoomVideo (JohnHeibel)](https://github.com/JohnHeibel/PDoomVideo) — Código fuente del video musical «I'm Upping My P(doom)» hecho con Claude Opus 5.5. Sin licencia declarada en el repo.
+- [claude-animation-skills (artemnovitckii)](https://github.com/artemnovitckii/claude-animation-skills) — Colección de skills de Claude Code para generar reels verticales animados por código sin footage, en estilos como PS2, Sims, Roblox, Vox, low-poly, Minecraft y Kurzgesagt; las cuatro ya catalogadas arriba (/zach-d-films, /stick-figure, /map-route y /breakdown) forman parte de esta colección. Licencia MIT.
+- [opus-motion-library (GovinduSasanka)](https://github.com/GovinduSasanka/opus-motion-library) — Biblioteca de motion graphics para Remotion/React: 616 motions parametrizables, 97 transiciones, 148 estilos y 33 recetas (títulos, charts, lower thirds, UI, 3D y mapas), con CLI y servidor MCP para agentes. Licencia MIT.
+- [video-shotcraft (Vincentwei1021)](https://github.com/Vincentwei1021/video-shotcraft) — Skill de Claude Code/Codex para promos de producto cinematográficas y editables con Remotion: 124 tarjetas de receta de shot y 150 previews de motion, beat sync, diseño de sonido, Motion Workbench y export a JianYing (CapCut CN). Licencia Apache-2.0.
+- [lemo-wake (lemomo-ai)](https://github.com/lemomo-ai/lemo-wake) — Plugin de Claude Code que convierte una imagen fija en una animación en bucle sin costuras de ~5 s (MP4, GIF, WebP o Live Photo): descompone la imagen en texto, formas, objetos y luz, los reconstruye en código y coreografía el movimiento, todo en local sin API keys; también separa la imagen en capas (PSD + PNG). Licencia CC BY-NC 4.0: uso no comercial, contactar al autor para uso comercial.
 
 ## 3. Partículas, 3D y postproducción
 

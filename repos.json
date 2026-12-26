@@ -1,8 +1,8 @@
 {
   "title": "Repositorios de GitHub",
   "source": "Notion: Repositorios de GitHub",
-  "synced_at": "2026-12-24",
-  "total_entries": 194,
+  "synced_at": "2026-12-26",
+  "total_entries": 198,
   "sections": [
     {
       "name": "1. Descomponer y planear la animación",
@@ -420,6 +420,50 @@
             {
               "label": "Repositorio",
               "url": "https://github.com/JohnHeibel/PDoomVideo"
+            }
+          ]
+        },
+        {
+          "name": "claude-animation-skills (artemnovitckii)",
+          "url": "https://github.com/artemnovitckii/claude-animation-skills",
+          "description": "Colección de skills de Claude Code para generar reels verticales animados por código sin footage, en estilos como PS2, Sims, Roblox, Vox, low-poly, Minecraft y Kurzgesagt; las cuatro ya catalogadas arriba (/zach-d-films, /stick-figure, /map-route y /breakdown) forman parte de esta colección. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/artemnovitckii/claude-animation-skills"
+            }
+          ]
+        },
+        {
+          "name": "opus-motion-library (GovinduSasanka)",
+          "url": "https://github.com/GovinduSasanka/opus-motion-library",
+          "description": "Biblioteca de motion graphics para Remotion/React: 616 motions parametrizables, 97 transiciones, 148 estilos y 33 recetas (títulos, charts, lower thirds, UI, 3D y mapas), con CLI y servidor MCP para agentes. Licencia MIT.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/GovinduSasanka/opus-motion-library"
+            }
+          ]
+        },
+        {
+          "name": "video-shotcraft (Vincentwei1021)",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "description": "Skill de Claude Code/Codex para promos de producto cinematográficas y editables con Remotion: 124 tarjetas de receta de shot y 150 previews de motion, beat sync, diseño de sonido, Motion Workbench y export a JianYing (CapCut CN). Licencia Apache-2.0.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/Vincentwei1021/video-shotcraft"
+            }
+          ]
+        },
+        {
+          "name": "lemo-wake (lemomo-ai)",
+          "url": "https://github.com/lemomo-ai/lemo-wake",
+          "description": "Plugin de Claude Code que convierte una imagen fija en una animación en bucle sin costuras de ~5 s (MP4, GIF, WebP o Live Photo): descompone la imagen en texto, formas, objetos y luz, los reconstruye en código y coreografía el movimiento, todo en local sin API keys; también separa la imagen en capas (PSD + PNG). Licencia CC BY-NC 4.0: uso no comercial, contactar al autor para uso comercial.",
+          "links": [
+            {
+              "label": "Repositorio",
+              "url": "https://github.com/lemomo-ai/lemo-wake"
             }
           ]
         }
